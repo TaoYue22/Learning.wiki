@@ -14,3 +14,7 @@
 * word-spacing, letter-spacing：默认值都是normal，字间隔和字母间隔
 * text-transform：(none, uppercase, lowercase, capitalize首字母大写)
 * text-decoration：文本装饰，包括文字加线，闪烁等
+* white-space：处理空白符，包括空格、换行和TAB(normal忽略，pre不忽略，nowrap除了</br>无法换行，pre-wrap保留空白符并自动换行，pre-line忽略空白符并换行)
+* direction：文本方向，对于行内元素，只有unicode-设置为bidi-override或者embed才会生效
+## 4. 字体
+* 
