@@ -17,4 +17,8 @@
 * white-space：处理空白符，包括空格、换行和TAB(normal忽略，pre不忽略，nowrap除了</br>无法换行，pre-wrap保留空白符并自动换行，pre-line忽略空白符并换行)
 * direction：文本方向，对于行内元素，只有unicode-设置为bidi-override或者embed才会生效
 ## 4. 字体
-* 
+* font-family：设置字体系列，按照顺序加载，字体中有空格时，要用''
+* font-style：文本显示格式(normal正常，italic斜体，oblique倾斜，后两个通常看起来一样)
+* font-weight：字体加粗(normal正常，bold粗体，bolder更粗，lighter更细，100-900数值定义粗细)
+* font-size：字体大小，em在IE下有问题，body使用100%字体则OK(像素设置，em设置：em*父元素像素=实际像素)
+* a:link, a:visited, a:hover, a:active：链接被访问，已被访问，移到链接，正在被点击链接的样式设置
