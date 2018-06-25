@@ -4,6 +4,7 @@
 * CSS子选择器：>
 * CSS相邻兄弟选择器：+
 * CSS属性选择器：[属性=值]，详细情况见：http://www.w3school.com.cn/css/css_syntax_attribute_selector.asp
+* CSS伪类语法：:(:active被激活, :focus拥有焦点, :hover鼠标悬浮元素上方, :link未被访问的链接, :visited已被访问的链接, :first-child第一个子元素, :lang有指定lang属性)
 ## 2. 背景
 * background-repeat：是否重复，默认不重复
 * background-position：背景起始位置(关键字，百分比，具体长度值)
@@ -40,8 +41,8 @@
 ## 8. 框模型
 * padding：内边距，按照上右下左的顺序设置(百分比：父元素的比例)
 * border-style：边框样式，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-style.asp)
-* border-width：边框宽度，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-width.asp)
-* border-color：边框颜色，按照上右下左的顺序
+* border-width：边框宽度，按照上右下左的顺序(http:///cssref/pr_border-width.asp)
+* border-color：边框颜色，按照上右下左的顺序www.w3school.com.cn
 * border：边框属性，按照宽度，样式，颜色顺序排列
 * margin值复制：如果缺少左外边距的值，则使用右外边距的值。如果缺少下外边距的值，则使用上外边距的值。如果缺少右外边距的值，则使用上外边距的值。![](http://www.w3school.com.cn/i/ct_css_margin_value.gif)
 * margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
