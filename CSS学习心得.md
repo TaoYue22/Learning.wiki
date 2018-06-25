@@ -35,3 +35,14 @@
 * caption-side：用于caption元素，指定标题top或者bottom
 * empty-cells：是否展示空单元格(show, hide和inherit)
 * table-layout：设置表格格局是否随着表格内容自适应(automatic, fixed, inherit)
+## 7. 轮廓
+* outline：设置轮廓的color, style, width(http://www.w3school.com.cn/css/css_outline.asp)
+## 8. 框模型
+* padding：内边距，按照上右下左的顺序设置(百分比：父元素的比例)
+* border-style：边框样式，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-style.asp)
+* border-width：边框宽度，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-width.asp)
+* border-color：边框颜色，按照上右下左的顺序
+* border：边框属性，按照宽度，样式，颜色顺序排列
+* margin值复制：如果缺少左外边距的值，则使用右外边距的值。如果缺少下外边距的值，则使用上外边距的值。如果缺少右外边距的值，则使用上外边距的值。![](http://www.w3school.com.cn/i/ct_css_margin_value.gif)
+* margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
+## 9. 定位
