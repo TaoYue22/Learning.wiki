@@ -22,3 +22,10 @@
 * font-weight：字体加粗(normal正常，bold粗体，bolder更粗，lighter更细，100-900数值定义粗细)
 * font-size：字体大小，em在IE下有问题，body使用100%字体则OK(像素设置，em设置：em*父元素像素=实际像素)
 * a:link, a:visited, a:hover, a:active：链接被访问，已被访问，移到链接，正在被点击链接的样式设置
+## 5. 列表
+* list-style-type：设置列表的样式，常用样式none和decimal(http://www.w3school.com.cn/cssref/pr_list-style-type.asp)
+* list-style-image：设置列表样式使用图片
+* list-style-position：设置列表中列表项标志的位置
+* list-style：按照顺序合并了上述3中样式
+## 6. 表格
+* 
