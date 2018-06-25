@@ -28,4 +28,10 @@
 * list-style-position：设置列表中列表项标志的位置
 * list-style：按照顺序合并了上述3中样式
 ## 6. 表格
-* 
+* border：设置表格边框，3个参数按照顺序指向宽度，样式，颜色(http://www.runoob.com/cssref/pr-border.html)
+* border-collapse：将表格的边框设置为单一边框(border-collapse:collapse)
+* text-align和vertical-align：设置水平和垂直对齐
+* border-spacing：表格横向和竖向border的间距
+* caption-side：用于caption元素，指定标题top或者bottom
+* empty-cells：是否展示空单元格(show, hide和inherit)
+* table-layout：设置表格格局是否随着表格内容自适应(automatic, fixed, inherit)
