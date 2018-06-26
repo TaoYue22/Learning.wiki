@@ -60,5 +60,15 @@
 * opacity：透明度(opacity:1.0, IE版本：filter:alpha(opacity=100))
 ## 12. 媒介
 * @media：定义以何种媒介来提交文档(常用：screen, print, tv等 http://www.w3school.com.cn/css/css_mediatypes.asp)
+## 13. 动画(Chrome和Safari使用-webkit-前缀, Opera使用-o-前缀, Firefox使用-moz-前缀)
+* animation-name：动画的名称(animation-name: name)
+* animation-duration：动画的周期(animation-duration: time)
+* animation-timing-function：动画的速度曲线(linear速度相同, ease慢快慢, ease-in低速开始, ease-out低速结束, ease-in-out低速开始和结束, cubic-bezier(n,n,n,n)自定义贝塞尔函数)
+* animation-delay：动画何时开始(animation-delay: time, 负数代表提前开始)
+* animation-iteration-count：动画播放次数(animation-iteration-count: n|infinite)
+* animation-direction：轮流反向播放动画(animation-direction: normal|alternate)
+* animation-play-state：规定动画播放还是暂停(animation-play-state: paused|running)
+* animation: 动画定义顺序name duration timing-function delay iteration-count direction
+* @keyframes：动画的规则, 支持百分比和from、to关键字
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
