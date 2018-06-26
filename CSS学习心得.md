@@ -5,6 +5,7 @@
 * CSS相邻兄弟选择器：+
 * CSS属性选择器：[属性=值]，详细情况见：http://www.w3school.com.cn/css/css_syntax_attribute_selector.asp
 * CSS伪类语法：:(:active被激活, :focus拥有焦点, :hover鼠标悬浮元素上方, :link未被访问的链接, :visited已被访问的链接, :first-child第一个子元素, :lang有指定lang属性)
+* CSS伪元素：(:first-line第一行, :first-letter第一个字符, :before,:after在元素的内容前后插入新内容)
 ## 2. 背景
 * background-repeat：是否重复，默认不重复
 * background-position：背景起始位置(关键字，百分比，具体长度值)
@@ -51,3 +52,6 @@
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
 * float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp)
 * clear：元素的哪一侧不允许其他浮动元素
+
+
+## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
