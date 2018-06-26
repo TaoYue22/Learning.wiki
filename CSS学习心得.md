@@ -18,6 +18,7 @@
 * text-decoration：文本装饰，包括文字加线，闪烁等
 * white-space：处理空白符，包括空格、换行和TAB(normal忽略，pre不忽略，nowrap除了</br>无法换行，pre-wrap保留空白符并自动换行，pre-line忽略空白符并换行)
 * direction：文本方向，对于行内元素，只有unicode-设置为bidi-override或者embed才会生效
+* cursor：指针类型(http://www.w3school.com.cn/cssref/pr_class_cursor.asp)
 ## 4. 字体
 * font-family：设置字体系列，按照顺序加载，字体中有空格时，要用''
 * font-style：文本显示格式(normal正常，italic斜体，oblique倾斜，后两个通常看起来一样)
@@ -52,6 +53,12 @@
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
 * float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp)
 * clear：元素的哪一侧不允许其他浮动元素
-
+## 10. 对齐
+* 水平对齐：均等地分配可用的外边距(margin: auto)
+* 左和右对齐：{position:absolute;right:0px;width:300px;}或者{float:right;width:300px;}
+## 11. 图片
+* opacity：透明度(opacity:1.0, IE版本：filter:alpha(opacity=100))
+## 12. 媒介
+* @media：定义以何种媒介来提交文档(常用：screen, print, tv等 http://www.w3school.com.cn/css/css_mediatypes.asp)
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
