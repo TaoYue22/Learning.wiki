@@ -25,6 +25,7 @@
 * font-weight：字体加粗(normal正常，bold粗体，bolder更粗，lighter更细，100-900数值定义粗细)
 * font-size：字体大小，em在IE下有问题，body使用100%字体则OK(像素设置，em设置：em*父元素像素=实际像素)
 * a:link, a:visited, a:hover, a:active：链接被访问，已被访问，移到链接，正在被点击链接的样式设置
+* font-variant：设置小型大写字母的字体显示文本(normal, small-caps小型大写字母, inherit)
 ## 5. 列表
 * list-style-type：设置列表的样式，常用样式none和decimal(http://www.w3school.com.cn/cssref/pr_list-style-type.asp)
 * list-style-image：设置列表样式使用图片
@@ -44,8 +45,10 @@
 * padding：内边距，按照上右下左的顺序设置(百分比：父元素的比例)
 * border-style：边框样式，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-style.asp)
 * border-width：边框宽度，按照上右下左的顺序(http:///cssref/pr_border-width.asp)
-* border-color：边框颜色，按照上右下左的顺序www.w3school.com.cn
+* border-color：边框颜色，按照上右下左的顺序
 * border：边框属性，按照宽度，样式，颜色顺序排列
+* border-bottom-left-radius, border-bottom-right-radius：左右圆角, 支持百分比和固定值，可使用border-radius属性
+* box-shadow：阴影(h-shadow水平阴影, v-shadow垂直阴影, blur模糊举例, blur阴影尺寸, color阴影颜色, inset内部阴影)
 * margin值复制：如果缺少左外边距的值，则使用右外边距的值。如果缺少下外边距的值，则使用上外边距的值。如果缺少右外边距的值，则使用上外边距的值。![](http://www.w3school.com.cn/i/ct_css_margin_value.gif)
 * margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
 ## 9. 定位
@@ -70,5 +73,22 @@
 * animation-play-state：规定动画播放还是暂停(animation-play-state: paused|running)
 * animation: 动画定义顺序name duration timing-function delay iteration-count direction
 * @keyframes：动画的规则, 支持百分比和from、to关键字
+## 14. BOX属性
+* overflow：裁剪(visible不裁剪, hidden裁剪不滚动, scroll裁剪滚动, auto超出就滚动)
+* rotation：旋转(rotation: 0-360deg)浏览器暂时不支持
+## 15. Content
+* Content：插入生成内容content: " (" attr(href) ")"
+* counter-increment：计数器增量(http://www.w3school.com.cn/tiy/t.asp?f=csse_gen_counter-reset)
+* counter-reset：重置计数器
+## 16. 多列属性(Chrome和Safari使用-webkit-前缀, Firefox使用-moz-前缀)
+* column-count：元素应该被划分的列数
+* column-gap：列之间的间隔
+* column-rule-color：列之间的颜色
+* column-rule-style：列之间的样式(与border一致)
+* column-rule-width：列之间的宽度(thin纤细, medium中等, thick宽厚, length自定义长度)
+* column-rule：宽度, 样式, 颜色
+* column-span：标题横跨多少列(1一列, all所有列)
+* column-width：列的宽度(auto, 长度)
+
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
