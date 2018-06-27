@@ -16,6 +16,9 @@
 * word-spacing, letter-spacing：默认值都是normal，字间隔和字母间隔
 * text-transform：(none, uppercase, lowercase, capitalize首字母大写)
 * text-decoration：文本装饰，包括文字加线，闪烁等
+* text-shadow：文本阴影(h-shadow水平阴影, v-shadow垂直阴影, blur模糊距离, color阴影颜色)
+* word-wrap：允许长单词换到下一行(normal, break-word)
+* text-overflow：文本溢出元素事件(clip修建文本, ellipsis显示省略号, string使用字符串代表)
 * white-space：处理空白符，包括空格、换行和TAB(normal忽略，pre不忽略，nowrap除了</br>无法换行，pre-wrap保留空白符并自动换行，pre-line忽略空白符并换行)
 * direction：文本方向，对于行内元素，只有unicode-设置为bidi-override或者embed才会生效
 * cursor：指针类型(http://www.w3school.com.cn/cssref/pr_class_cursor.asp)
@@ -30,7 +33,7 @@
 * list-style-type：设置列表的样式，常用样式none和decimal(http://www.w3school.com.cn/cssref/pr_list-style-type.asp)
 * list-style-image：设置列表样式使用图片
 * list-style-position：设置列表中列表项标志的位置
-* list-style：按照顺序合并了上述3中样式
+* list-style：按照顺序合并了上述3种样式
 ## 6. 表格
 * border：设置表格边框，3个参数按照顺序指向宽度，样式，颜色(http://www.runoob.com/cssref/pr-border.html)
 * border-collapse：将表格的边框设置为单一边框(border-collapse:collapse)
@@ -39,6 +42,7 @@
 * caption-side：用于caption元素，指定标题top或者bottom
 * empty-cells：是否展示空单元格(show, hide和inherit)
 * table-layout：设置表格格局是否随着表格内容自适应(automatic, fixed, inherit)
+* visibility：在表格中使用是删除一行或一列(visibility:collapse)
 ## 7. 轮廓
 * outline：设置轮廓的color, style, width(http://www.w3school.com.cn/css/css_outline.asp)
 ## 8. 框模型
@@ -51,9 +55,11 @@
 * box-shadow：阴影(h-shadow水平阴影, v-shadow垂直阴影, blur模糊举例, blur阴影尺寸, color阴影颜色, inset内部阴影)
 * margin值复制：如果缺少左外边距的值，则使用右外边距的值。如果缺少下外边距的值，则使用上外边距的值。如果缺少右外边距的值，则使用上外边距的值。![](http://www.w3school.com.cn/i/ct_css_margin_value.gif)
 * margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
+* resize：用户对元素的尺寸进行调整(none不可调整, both可调整高度和宽度, horizontal可调整宽度, vertical可调整高度)
 ## 9. 定位
 * display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
+* clip：裁剪绝对定位元素(rect (top, right, bottom, left)按照上右下左裁剪)
 * float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp)
 * clear：元素的哪一侧不允许其他浮动元素
 ## 10. 对齐
@@ -89,6 +95,19 @@
 * column-rule：宽度, 样式, 颜色
 * column-span：标题横跨多少列(1一列, all所有列)
 * column-width：列的宽度(auto, 长度)
+## 17. 2D/3D 转换属性
+* transform：旋转、缩放、移动、倾斜(http://www.w3school.com.cn/cssref/pr_transform.asp)
+* transform-origin：改变被转换元素的位置(x, y, z轴)
+* transform-style：被嵌套元素在3D 空间中如何展示(flat不保留3D位置, preserve-3d保留3D位置)
+* perspective：3D 元素的透视效果(number, none)
+* perspective-origin：3D 元素的底部位置(x-axis, y-axis)
+* backface-visibility：元素在不面对屏幕时是否可见(visible可见, hidden不可见)
+## 18. 过渡属性
+* transition-property：定义过度属性的值(none, all, propertyCSS 属性名称transition-property: width)
+* transition-duration：动画花费的时间
+* transition-timing-function：动画过渡的曲线(linear相同速度, ease慢快慢, ease-in开始慢, ease-out结束慢, ease-in-out开始和结束慢, 自定义)
+* transition-delay：过渡效果何时开始
+* transition：按照如上顺序定义过渡
 
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
