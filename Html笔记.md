@@ -47,4 +47,27 @@
 3. draggable：是否可拖动
 4. spellcheck：是否启用拼写检查
 5. tabindex：控制tab的顺序
+## Html事件
+1. onresize：浏览器被调整窗口大小时触发的事件
+2. onblur：失去焦点时触发的事件
+3. onfocus：获得焦点时触发的事件
+4. onselect：文本被选中时触发
+5. onsubmit：提交表单时触发
+6. onkeydown：按下按键时触发
+7. onkeypress：敲击按钮时触发
+8. onkeyup：释放按键时触发
+9. ondblclick：鼠标双击触发
+10. canPlayType()：判断浏览器是否支持某种视频, 入参只有type(video/ogg; codecs="theora, vorbis")
+11. load()：重载视频或者音频
+12. play(), pause()：播放和暂停方法
+13. autoplay：加载完成后自动播放
+14. buffered：已被缓冲的范围
+15. controls：是否展示播放控件
+16. currentSrc：获得视频的播放URL
+17. currentTime：设置当前播放位置, 秒为单位
+18. defaultMuted：是否静音
+19. duration：视频的长度
+20. muted：是否静音
+21. loadeddata：已加载视频时
+22. HTML5视频属性：(http://www.w3school.com.cn/tags/html_ref_audio_video_dom.asp)
 ## Html参考手册：http://www.w3school.com.cn/tags/index.asp
