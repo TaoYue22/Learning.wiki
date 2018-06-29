@@ -10,16 +10,41 @@
 8. \<b>：标签规定粗体文本(_应该使用 \<h1> - \<h6> 来表示标题，使用 \<em> 标签来表示强调的文本，应该使用 \<strong> 标签来表示重要文本，应该使用 \<mark> 标签来表示标注的/突出显示的文本_)
 9. \<base>：标签为页面上的所有链接规定默认地址或默认目标，配置在head中
 10. \<frameset>：(cols, rows可使用百分比或者像素, noresize="noresize"不能调整)
-11. \<dl>, \<dt>, \<dd>：定义列表(`<dl><dt>计算机</dt><dd>用来计算的仪器</dd></dl>`)
+11. \<dl>, \<dt>, \<dd>：定义列表
+<pre>
+&lt;dl&gt;
+  &lt;dt&gt;计算机&lt;/dt&gt;
+  &lt;dd>用来计算的仪器&lt;/dd&gt;
+&lt;/dl&gt;
+</pre>
 12. \<embed>或者\<object>：插入一段音频或视频
 13. \<audio>：插入一段音频, \<source>指向具体的音频路径
 14. \<video>：插入一段视频, \<source>指向具体的视频路径
-`<video width="320" height="240" controls="controls">`
-  `<source src="movie.mp4" type="video/mp4" />`
-  `<source src="movie.ogg" type="video/ogg" />`
-  `<source src="movie.webm" type="video/webm" />`
-  `<object data="movie.mp4" width="320" height="240">`
-    `<embed src="movie.swf" width="320" height="240" />`
-  `</object>`
-`</video>`
+<pre>
+音频：
+&lt;audio controls="controls" height="100" width="100"&gt;
+  &lt;source src="song.mp3" type="audio/mp3" /&gt;
+  &lt;source src="song.ogg" type="audio/ogg" /&gt;
+  &lt;embed height="100" width="100" src="song.mp3" /&gt;
+&lt;/audio&gt;
+视频：
+&lt;video width="320" height="240" controls="controls"&gt;
+  &lt;source src="movie.mp4" type="video/mp4" /&gt;
+  &lt;source src="movie.ogg" type="video/ogg" /&gt;
+  &lt;source src="movie.webm" type="video/webm" /&gt;
+  &lt;object data="movie.mp4" width="320" height="240"&gt;
+    &lt;embed src="movie.swf" width="320" height="240" /&gt;
+  &lt;/object&gt;
+&lt;/video&gt;
+</pre>
+15. 拖放：被拖拽draggable="true", ondragstart决定拖动什么数据, 一般存放id, ondragover被拖动的数据能够被放置到何处, 在这阻止默认事件preventDefault, ondrop放开被拖数据时的事件，用appendChild来实现
+16. 应用程序缓存：manifest(&lt;html manifest="demo.appcache"&gt;, manifest 文件需要设置正确的 MIME-type，即 "text/cache-manifest"。必须在 web 服务器上进行配置。)
+17. Web worker：运行在后台的JavaScript, 不会影响页面性能(要保证存在的外部JS文件, 使用postMessage发送事件, 在代码中new Worker("JS文件所在的路径"), 使用onmessage接受后台JS收到的数据, webWorker.onmessage = function(event){event.data}, 终止webWorker使用webWorker.terminate())
+18. EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
+## Html属性
+1. contenteditable：规定元素内容是否可编辑
+2. data-*：规定元素的私有数据
+3. draggable：是否可拖动
+4. spellcheck：是否启用拼写检查
+5. tabindex：控制tab的顺序
 ## Html参考手册：http://www.w3school.com.cn/tags/index.asp
