@@ -1,7 +1,7 @@
 # JavaScript笔记
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
-* join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔。(默认逗号)
+* join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
 * pop()：删除并返回数组的最后一个元素
 * reverse()：颠倒数组中元素的顺序
 * shift()：删除并返回数组的第一个元素
@@ -13,4 +13,62 @@
 * toString()：字符串化
 ## Date
 * getTimezoneOffset()：本地时间与 GMT 时间之间的时间差，以分钟为单位，除以60是相差的时区
+* parse()：获取从 1970/01/01 到指定日期的毫秒数Date.parse(datestring)
+* UTC()：Date.UTC(year,month,day,hours,minutes,seconds,ms),根据世界时返回 1970 年 1 月 1 日 到指定日期的毫秒数
+## Math
+* abs(x)：绝对值
+* ceil(x)：对数字进行向上舍入
+* floor(x)：对数字进行向下舍入
+* max(x,y)：返回较大值
+* min(x,y)：返回较小值
+* random()：伪随机数
+* round(x)：四舍五入
+## Number
+* toString()：字符串化
+* toFixed()：截取指定长度小数点的字符串化，参数在0到20之间
+* toExponential()：转化为指数计数法
+* toPrecision()：转化为指定小数位的指数计数法，入参在1到21之间
+## String
+* charAt()：返回在指定位置的字符
+* charCodeAt()：返回指定位置的Unicode编码
+* concat()：链接字符串
+* lastIndexOf()：从后向前检索字符串
+* match()：匹配指定字符串或者匹配正则表达式
+* replace()：替换字符串，参数一是正则表达式或者字符串，参数二是要替换的字符串
+* search()：检索字符串中指定的子字符串，参数是正则表达式或者字符串
+* slice()：截取并返回新的字符串
+## Function
+* escape()和unescape()：对指定字符转义和反转义
+* eval()：计算某个字符串，并执行其中的的 JavaScript 代码
+* parseFloat()：解析字符串，返回浮点数
+* isNaN()：判断入参是否是数字值
+## Window对象方法
+* focus()，blur()：获得，移开焦点
+* setInterval()，clearInterval()：每隔一段时间调用方法
+* setTimeout()，clearTimeout()：指定的毫秒数后调用函数或计算表达式
+* print()：打印当前页面
+* prompt()：显示提示框(text对话框中显示的纯文本，默认的输入文本)
+* resizeTo()，resizeby()：调整窗口的大小，调整到窗口的大小
+* scrollBy()，scrollTo()：内容滚动到指定的目标
+## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
+* cookieEnabled：是否启用cookie
+* browserLanguage：浏览器的语言
+* appName：浏览器的名称
+## Screen对象属性
+* availHeight：显示屏幕的高度 (除 Windows 任务栏之外)
+* height：显示屏的高度
+## History
+* length：浏览器历史列表中的 URL 数量
+* back()：加载前一个URL
+* forward()：加载下一个URL
+* go()：加载 history 列表中的某个具体页面
+## Location
+* hash：返回当前锚点
+* protocol：返回协议
+* replace()：替换当前的location
+## Document
+* cookie：所有的cookie
+* domain：当前文档的域名
+* referrer：载入当前文档的URL的来源
+* URL：当前文档的URL
 ## JavaScript参考手册：http://www.w3school.com.cn/jsref/jsref_obj_array.asp
