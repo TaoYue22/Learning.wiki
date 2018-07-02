@@ -25,4 +25,23 @@
 * innerWidth()：包括内边距
 * outerWidth()：包括内边距和边框
 * outerWidth(true)：包含内边距、边框和外边距
-## jQuery参考实例：https://www.runoob.com/jquery/jquery-examples.html
+## jQuery遍历
+* parent()：返回直接父元素
+* parents()：所有的祖先元素，参数一是标签名，过滤指定的标签
+* parentsUntil()：$("span").parentsUntil("div")，返回<span> 与 <div> 元素之间的所有祖先元素
+* children()：返回被选元素的所有直接子元素，参数一选择器
+* find()：根据条件查找，支持"*"，选择器和元素
+* siblings()：返回同胞元素，条件同上
+* next()：返回下一个同胞元素
+* nextAll()：返回被选元素的所有跟随的同胞元素
+* nextUntil()：返回介于两个给定参数之间的所有跟随的同胞元素
+* first()，last()：被选元素的首个和最后的元素
+* eq()：被选元素中带有指定索引的元素
+* filter()，not()：根据条件返回匹配和不匹配的所有元素
+## jQuery AJAX
+* load()：从服务器加载数据
+* $.get()：从服务器上的一个文件中取回数据，参数一URL，参数二回调函数
+* $.post()：向服务器提交数据，参数一URL，参数二data，参数三回调函数
+## jQuery其他
+* $.noConflict()：释放$指向jQuery
+## jQuery参考实例：https://www.runoob.com/jquery/jquery-ref-selectors.html
