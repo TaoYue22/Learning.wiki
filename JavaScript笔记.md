@@ -71,4 +71,15 @@
 * domain：当前文档的域名
 * referrer：载入当前文档的URL的来源
 * URL：当前文档的URL
+## Element
+* appendChild()：添加新的子节点
+* getAttribute()：返回元素节点的指定属性值
+* hasAttribute()：判断是否拥有指定属性
+* hasChildNodes()：是否拥有子节点
+* innerHTML：返回元素的内容
+* clientHeight，clientWidth：元素的可见高度和宽度
+* offsetHeight，offsetWidth：返回元素的高度和宽度
+* scrollHeight，scrollWidth：返回元素的整体高度和宽度
+* scrollTop，scrollLeft：返回元素左边缘与视图之间的距离
+* replaceChild()：替换元素子节点
 ## JavaScript参考手册：http://www.w3school.com.cn/jsref/jsref_obj_array.asp
