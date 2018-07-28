@@ -23,7 +23,7 @@
 </pre>
 * \<embed>或者\<object>：插入一段音频或视频
 * \<audio>：插入一段音频, \<source>指向具体的音频路径
-* \<video>：插入一段视频, \<source>指向具体的视频路径
+* \<video>：插入一段视频, \<source>指向具体的视频路径，poster属性指向未播放的时候的插图
 <pre>
 音频：
 &lt;audio controls="controls" height="100" width="100"&gt;
