@@ -1,25 +1,29 @@
 # Html笔记
 ## Html标签
-1. \<a>：超链接(herf配置#name指向本页面name为name的标签, mailto指向发送邮件)
-2. \<abbr>：指示简称或缩写
-3. \<address>：斜体的联系信息
-4. \<area>：带有可点击区域的图像(alt必须要, 指向替换文本, shape指向区域的形状(circ, rect矩形, poly多边形), coords可点击区域的坐标值)
-5. \<article>：标签规定独立的自包含内容
-6. \<aside>：的内容可用作文章的侧栏
-7. \<audio>：标签定义声音(autoplay="autoplay", controls="controls"显示播放控件, loop="loop"循环, muted="muted"静音, preload="preload"预播放, src音频URL)
-8. \<b>：标签规定粗体文本(_应该使用 \<h1> - \<h6> 来表示标题，使用 \<em> 标签来表示强调的文本，应该使用 \<strong> 标签来表示重要文本，应该使用 \<mark> 标签来表示标注的/突出显示的文本_)
-9. \<base>：标签为页面上的所有链接规定默认地址或默认目标，配置在head中
-10. \<frameset>：(cols, rows可使用百分比或者像素, noresize="noresize"不能调整)
-11. \<dl>, \<dt>, \<dd>：定义列表
+* \<a>：超链接(herf配置#name指向本页面name为name的标签, mailto指向发送邮件)
+* \<abbr>：指示简称或缩写
+* \<address>：斜体的联系信息
+* \<area>：带有可点击区域的图像(alt必须要, 指向替换文本, shape指向区域的形状(circ, rect矩形, poly多边形), coords可点击区域的坐标值)
+* \<article>：标签规定独立的自包含内容
+* \<aside>：的内容可用作文章的侧栏
+* \<audio>：标签定义声音(autoplay="autoplay", controls="controls"显示播放控件, loop="loop"循环, muted="muted"静音, preload="preload"预播放, src音频URL)
+* \<b>：标签规定粗体文本(_应该使用 \<h1> - \<h6> 来表示标题，使用 \<em> 标签来表示强调的文本，应该使用 \<strong> 标签来表示重要文本，应该使用 \<mark> 标签来表示标注的/突出显示的文本_)
+* \<base>：标签为页面上的所有链接规定默认地址或默认目标，配置在head中
+* \<frameset>：(cols, rows可使用百分比或者像素, noresize="noresize"不能调整)
+* \<caption>：table的标题属性
+* \<datalist>：使用option添加下拉选项，input添加list属性，指向datalist的id（众多浏览器不支持）
+* \<select>：对option标签增加下拉列表的分类，optgroup使用方法\<optgroup label="name">
+* <fieldset>：表单的边框属性，标题请使用\<legend>标签
+* \<dl>, \<dt>, \<dd>：定义列表
 <pre>
 &lt;dl&gt;
   &lt;dt&gt;计算机&lt;/dt&gt;
   &lt;dd>用来计算的仪器&lt;/dd&gt;
 &lt;/dl&gt;
 </pre>
-12. \<embed>或者\<object>：插入一段音频或视频
-13. \<audio>：插入一段音频, \<source>指向具体的音频路径
-14. \<video>：插入一段视频, \<source>指向具体的视频路径
+* \<embed>或者\<object>：插入一段音频或视频
+* \<audio>：插入一段音频, \<source>指向具体的音频路径
+* \<video>：插入一段视频, \<source>指向具体的视频路径
 <pre>
 音频：
 &lt;audio controls="controls" height="100" width="100"&gt;
@@ -37,13 +41,10 @@
   &lt;/object&gt;
 &lt;/video&gt;
 </pre>
-15. 拖放：被拖拽draggable="true", ondragstart决定拖动什么数据, 一般存放id, ondragover被拖动的数据能够被放置到何处, 在这阻止默认事件preventDefault, ondrop放开被拖数据时的事件，用appendChild来实现
-16. 应用程序缓存：manifest(&lt;html manifest="demo.appcache"&gt;, manifest 文件需要设置正确的 MIME-type，即 "text/cache-manifest"。必须在 web 服务器上进行配置。)
-17. Web worker：运行在后台的JavaScript, 不会影响页面性能(要保证存在的外部JS文件, 使用postMessage发送事件, 在代码中new Worker("JS文件所在的路径"), 使用onmessage接受后台JS收到的数据, webWorker.onmessage = function(event){event.data}, 终止webWorker使用webWorker.terminate())
-18. EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
-19. caption：table的标题属性
-20. datalist：使用option添加下拉选项，input添加list属性，指向datalist的id（众多浏览器不支持）
-21. select：对option标签增加下拉列表的分类，optgroup使用方法\<optgroup label="name">
+* 拖放：被拖拽draggable="true", ondragstart决定拖动什么数据, 一般存放id, ondragover被拖动的数据能够被放置到何处, 在这阻止默认事件preventDefault, ondrop放开被拖数据时的事件，用appendChild来实现
+* 应用程序缓存：manifest(&lt;html manifest="demo.appcache"&gt;, manifest 文件需要设置正确的 MIME-type，即 "text/cache-manifest"。必须在 web 服务器上进行配置。)
+* Web worker：运行在后台的JavaScript, 不会影响页面性能(要保证存在的外部JS文件, 使用postMessage发送事件, 在代码中new Worker("JS文件所在的路径"), 使用onmessage接受后台JS收到的数据, webWorker.onmessage = function(event){event.data}, 终止webWorker使用webWorker.terminate())
+* EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
 ## Html属性
 1. contenteditable：规定元素内容是否可编辑
 2. data-*：规定元素的私有数据
