@@ -13,7 +13,7 @@
 * \<caption>：table的标题属性
 * \<datalist>：使用option添加下拉选项，input添加list属性，指向datalist的id（众多浏览器不支持）
 * \<select>：对option标签增加下拉列表的分类，optgroup使用方法\<optgroup label="name">
-* <fieldset>：表单的边框属性，标题请使用\<legend>标签
+* \<fieldset>：表单的边框属性，标题请使用\<legend>标签
 * \<dl>, \<dt>, \<dd>：定义列表
 <pre>
 &lt;dl&gt;
