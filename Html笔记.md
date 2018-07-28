@@ -43,6 +43,7 @@
 18. EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
 19. caption：table的标题属性
 20. datalist：使用option添加下拉选项，input添加list属性，指向datalist的id（众多浏览器不支持）
+21. select：对option标签增加下拉列表的分类，optgroup使用方法\<optgroup label="name">
 ## Html属性
 1. contenteditable：规定元素内容是否可编辑
 2. data-*：规定元素的私有数据
