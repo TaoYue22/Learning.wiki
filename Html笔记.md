@@ -42,6 +42,7 @@
 17. Web worker：运行在后台的JavaScript, 不会影响页面性能(要保证存在的外部JS文件, 使用postMessage发送事件, 在代码中new Worker("JS文件所在的路径"), 使用onmessage接受后台JS收到的数据, webWorker.onmessage = function(event){event.data}, 终止webWorker使用webWorker.terminate())
 18. EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
 19. caption：table的标题属性
+20. datalist：使用option添加下拉选项，input添加list属性，指向datalist的id
 ## Html属性
 1. contenteditable：规定元素内容是否可编辑
 2. data-*：规定元素的私有数据
