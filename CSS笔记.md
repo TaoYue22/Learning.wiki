@@ -2,7 +2,7 @@
 ## 1. CSS选择器
 * CSS后代选择器：空格
 * CSS子选择器：>
-* CSS相邻兄弟选择器：+
+* CSS相邻兄弟选择器：+   通用兄弟选择器：~
 * CSS属性选择器：[属性=值]，详细情况见：http://www.w3school.com.cn/css/css_syntax_attribute_selector.asp
 * CSS伪类语法：:(:active被激活, :focus拥有焦点, :hover鼠标悬浮元素上方, :link未被访问的链接, :visited已被访问的链接, :first-child第一个子元素, :lang有指定lang属性)
 * CSS伪元素：(:first-line第一行, :first-letter第一个字符, :before,:after在元素的内容前后插入新内容)
