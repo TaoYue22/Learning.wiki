@@ -1,5 +1,5 @@
 # CSS笔记
-* CSS继承性：color/font-/text-/line开头的属性才能继承
+* CSS继承性：color/font-/text-/line开头的属性才能继承(a标签的文字颜色和下划线不能继承，h标签的文字大小不能继承)
 * CSS层叠性
 * CSS优先级
 ## 1. CSS选择器
