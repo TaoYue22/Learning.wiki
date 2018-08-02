@@ -63,7 +63,7 @@
 * margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
 * resize：用户对元素的尺寸进行调整(none不可调整, both可调整高度和宽度, horizontal可调整宽度, vertical可调整高度)
 * box-sizeing：设置padding和border，保证元素空间不变
-* margin：用于控制相邻关系的边距，如果是嵌套关系，对父元素设置border可以实现父子margin（优先考虑padding）
+* margin：用于控制相邻关系的边距，如果是嵌套关系，对父元素设置border可以实现父子margin（优先考虑padding），margin: 0 auto水平居中
 ## 9. 定位
 * display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
