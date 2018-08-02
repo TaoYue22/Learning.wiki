@@ -51,7 +51,7 @@
 * visibility：在表格中使用是删除一行或一列(visibility:collapse)
 ## 7. 轮廓
 * outline：设置轮廓的color, style, width(http://www.w3school.com.cn/css/css_outline.asp)
-## 8. 框模型
+## 8. 框&框模型
 * padding：内边距，按照上右下左的顺序设置(百分比：父元素的比例)
 * border-style：边框样式，按照上右下左的顺序(http://www.w3school.com.cn/cssref/pr_border-style.asp)
 * border-width：边框宽度，按照上右下左的顺序(http:///cssref/pr_border-width.asp)
@@ -62,6 +62,7 @@
 * margin值复制：如果缺少左外边距的值，则使用右外边距的值。如果缺少下外边距的值，则使用上外边距的值。如果缺少右外边距的值，则使用上外边距的值。![](http://www.w3school.com.cn/i/ct_css_margin_value.gif)
 * margin外边距合并：当两个垂直外边距相遇时，它们将形成一个外边距
 * resize：用户对元素的尺寸进行调整(none不可调整, both可调整高度和宽度, horizontal可调整宽度, vertical可调整高度)
+* box-sizeing：设置padding和border，保证元素空间不变
 ## 9. 定位
 * display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
