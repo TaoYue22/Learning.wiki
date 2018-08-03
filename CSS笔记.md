@@ -68,7 +68,7 @@
 * display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
 * clip：裁剪绝对定位元素(rect (top, right, bottom, left)按照上右下左裁剪)
-* float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp)
+* float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp),浮动不允许margin，浮动不区分块级和行内元素，都能显示同一行，在浮动流中，行内元素也能设置宽高
 * clear：元素的哪一侧不允许其他浮动元素
 ## 10. 对齐
 * 水平对齐：均等地分配可用的外边距(margin: auto)
