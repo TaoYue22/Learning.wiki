@@ -3,6 +3,7 @@
 * CSS层叠性：相同属性会被覆盖
 * CSS优先级：直接选中大于间接选中，间接选中父级大于爷爷级，相同选择器后者大于前者，id>class>标签>通配符>继承>浏览器默认
 * 文本级标签只能存放一些文本，图片和超链接,块级元素独占一行，可以设置宽高，行内元素不行，行内块级元素img不独占一行，可设置宽高
+* CSS编写顺序：1.清空默认边距 2.清空默认样式 3.设置文字大小，颜色，字体
 ## 1. CSS选择器
 * CSS后代选择器：空格
 * CSS子选择器：>
@@ -27,7 +28,7 @@
 * white-space：处理空白符，包括空格、换行和TAB(normal忽略，pre不忽略，nowrap除了</br>无法换行，pre-wrap保留空白符并自动换行，pre-line忽略空白符并换行)
 * direction：文本方向，对于行内元素，只有unicode-设置为bidi-override或者embed才会生效
 * cursor：指针类型(http://www.w3school.com.cn/cssref/pr_class_cursor.asp)
-## 4. 字体
+## 4. 字体（h1无法继承文字的样式）
 * font-family：设置字体系列，按照顺序加载，字体中有空格时，要用''
 * font-style：文本显示格式(normal正常，italic斜体，oblique倾斜，后两个通常看起来一样)
 * font-weight：字体加粗(normal正常，bold粗体，bolder更粗，lighter更细，100-900数值定义粗细)
