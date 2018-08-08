@@ -10,7 +10,7 @@
 * CSS相邻兄弟选择器：+   通用兄弟选择器：~
 * 序选择器：first-child, first-of-type, nth-of-child(num), nth-of-type(num), nth-last-of-child(num), nth-last-of-type(num), only-child,only-of-type
 * CSS属性选择器：[属性=值]，详细情况见：http://www.w3school.com.cn/css/css_syntax_attribute_selector.asp
-* CSS伪类语法：:(:active被激活, :focus拥有焦点, :hover鼠标悬浮元素上方, :link未被访问的链接, :visited已被访问的链接, :first-child第一个子元素, :lang有指定lang属性)
+* CSS伪类语法：:(:link未被访问的链接, :visited已被访问的链接, :hover鼠标悬浮元素上方, :active被激活, :focus拥有焦点, :lang有指定lang属性)
 * CSS伪元素：(:first-line第一行, :first-letter第一个字符, :before,:after在元素的内容前后插入新内容)
 ## 2. 背景
 * background-repeat：是否重复，默认不重复
@@ -114,6 +114,7 @@
 * perspective-origin：3D 元素的底部位置(x-axis, y-axis)
 * backface-visibility：元素在不面对屏幕时是否可见(visible可见, hidden不可见)
 ## 18. 过渡属性
+* 过渡三要素：1.必须有属性发生变化 2.定义哪个属性发生过渡 3.过渡效果的时长
 * transition-property：定义过度属性的值(none, all, propertyCSS 属性名称transition-property: width)
 * transition-duration：动画花费的时间
 * transition-timing-function：动画过渡的曲线(linear相同速度, ease慢快慢, ease-in开始慢, ease-out结束慢, ease-in-out开始和结束慢, 自定义)
