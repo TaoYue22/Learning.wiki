@@ -8,7 +8,7 @@
 * CSS后代选择器：空格
 * CSS子选择器：>
 * CSS相邻兄弟选择器：+   通用兄弟选择器：~
-* 序选择器：first-child, first-of-type, nth-of-child(num), nth-of-type(num), nth-last-of-child(num), nth-last-of-type(num), only-child,only-of-type
+* 序选择器：first-child, first-of-type, nth-child(num), nth-of-type(num), nth-last-child(num), nth-last-of-type(num), only-child,only-of-type
 * CSS属性选择器：[属性=值]，详细情况见：http://www.w3school.com.cn/css/css_syntax_attribute_selector.asp
 * CSS伪类语法：:(:link未被访问的链接, :visited已被访问的链接, :hover鼠标悬浮元素上方, :active被激活, :focus拥有焦点, :lang有指定lang属性)
 * CSS伪元素：(:first-line第一行, :first-letter第一个字符, :before,:after在元素的内容前后插入新内容)
