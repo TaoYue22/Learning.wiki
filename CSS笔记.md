@@ -112,7 +112,7 @@
 * transform-origin：改变被转换元素的中心点(x, y, z轴)
 * transform-style：被嵌套元素在3D 空间中如何展示(flat不保留3D位置, preserve-3d保留3D位置)
 * perspective：3D 元素的透视效果(number, none)，此属性要设置父元素之上
-* perspective-origin：3D 元素的底部位置(x-axis, y-axis)
+* perspective-origin：3D 元素的旋转支点(x-axis, y-axis)
 * backface-visibility：元素在不面对屏幕时是否可见(visible可见, hidden不可见)
 ## 18. 过渡属性（过渡需要人为触发）
 * 过渡三要素：1.必须有属性发生变化 2.定义哪个属性发生过渡 3.过渡效果的时长
