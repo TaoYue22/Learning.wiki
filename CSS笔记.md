@@ -80,7 +80,7 @@
 * opacity：透明度(opacity:1.0, IE版本：filter:alpha(opacity=100))
 ## 12. 媒介
 * @media：定义以何种媒介来提交文档(常用：screen, print, tv等 http://www.w3school.com.cn/css/css_mediatypes.asp)
-## 13. 动画(Chrome和Safari使用-webkit-前缀, Opera使用-o-前缀, Firefox使用-moz-前缀)
+## 13. 动画(Chrome和Safari使用-webkit-前缀, Opera使用-o-前缀, Firefox使用-moz-前缀，不需要人为触发)
 * animation-name：动画的名称(animation-name: name)
 * animation-duration：动画的周期(animation-duration: time)
 * animation-timing-function：动画的速度曲线(linear速度相同, ease慢快慢, ease-in低速开始, ease-out低速结束, ease-in-out低速开始和结束, cubic-bezier(n,n,n,n)自定义贝塞尔函数)
@@ -88,6 +88,7 @@
 * animation-iteration-count：动画播放次数(animation-iteration-count: n|infinite)
 * animation-direction：轮流反向播放动画(animation-direction: normal|alternate)
 * animation-play-state：规定动画播放还是暂停(animation-play-state: paused|running)
+* animation-fill-mode：保持动画属性none|forwards|backwards|both
 * animation: 动画定义顺序name duration timing-function delay iteration-count direction
 * @keyframes：动画的规则, 支持百分比和from、to关键字
 ## 14. BOX属性
@@ -108,12 +109,12 @@
 * column-width：列的宽度(auto, 长度)
 ## 17. 2D/3D 转换属性
 * transform：旋转(rotate)、缩放(scale)、移动(translate)、倾斜(http://www.w3school.com.cn/cssref/pr_transform.asp)
-* transform-origin：改变被转换元素的位置(x, y, z轴)
+* transform-origin：改变被转换元素的中心点(x, y, z轴)
 * transform-style：被嵌套元素在3D 空间中如何展示(flat不保留3D位置, preserve-3d保留3D位置)
-* perspective：3D 元素的透视效果(number, none)
+* perspective：3D 元素的透视效果(number, none)，此属性要设置父元素之上
 * perspective-origin：3D 元素的底部位置(x-axis, y-axis)
 * backface-visibility：元素在不面对屏幕时是否可见(visible可见, hidden不可见)
-## 18. 过渡属性
+## 18. 过渡属性（过渡需要人为触发）
 * 过渡三要素：1.必须有属性发生变化 2.定义哪个属性发生过渡 3.过渡效果的时长
 * transition-property：定义过度属性的值(none, all, propertyCSS 属性名称transition-property: width)
 * transition-duration：动画花费的时间
