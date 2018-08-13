@@ -16,6 +16,7 @@
 * background-repeat：是否重复，默认不重复
 * background-position：背景起始位置(关键字，百分比，具体长度值)
 * background-attachment：背景是否固定(设置fixed兼容多个浏览器)
+* background-size：cover(保证背景填满，且随着浏览器改变大小)
 ## 3. 文本
 * text-indent：缩进文本(正值，负值，百分之，支持继承)
 * text-align：justify水平居中，对block是没有效果的
