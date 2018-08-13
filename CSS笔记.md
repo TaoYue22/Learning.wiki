@@ -17,6 +17,8 @@
 * background-position：背景起始位置(关键字，百分比，具体长度值)
 * background-attachment：背景是否固定(设置fixed兼容多个浏览器)
 * background-size：cover(宽度都者高度都拉伸到100%),contain(宽度或者高度一个拉伸到100%)
+* background-origin：规定背景图片定位区域(padding-box|border-box|content-box)
+* background-clip：规定从哪个区域开始绘制背景，参数同上
 ## 3. 文本
 * text-indent：缩进文本(正值，负值，百分之，支持继承)
 * text-align：justify水平居中，对block是没有效果的
