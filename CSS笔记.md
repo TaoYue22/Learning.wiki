@@ -69,10 +69,10 @@
 * box-sizeing：设置padding和border，保证元素空间不变
 * margin：用于控制相邻关系的边距，如果是嵌套关系，对父元素设置border可以实现父子margin（优先考虑padding），margin: 0 auto水平居中
 ## 9. 定位
-* display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp),弹性盒子(http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html?utm_source=tuicool)
+* display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp), 弹性盒子(http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html?utm_source=tuicool)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
 * clip：裁剪绝对定位元素(rect (top, right, bottom, left)按照上右下左裁剪)
-* float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp),浮动不允许margin，浮动不区分块级和行内元素，都能显示同一行，在浮动流中，行内元素也能设置宽高，清除浮动允许你在不设置父元素标签的情况下，也能独立的显示2行（https://blog.csdn.net/u011342403/article/details/70568271）
+* float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp), 浮动不允许margin,浮动不区分块级和行内元素,都能显示同一行，在浮动流中，行内元素也能设置宽高，清除浮动允许你在不设置父元素标签的情况下，也能独立的显示2行（https://blog.csdn.net/u011342403/article/details/70568271）
 * clear：元素的哪一侧不允许其他浮动元素
 * 相对定位：相对于以前在标准流的位置来进行移动，使用top,left等进行偏移
 * 绝对定位：脱离标准流，默认相对于body偏移，若祖先元素有除了静态定位流以外的定位流，以祖先元素为准。以body作为参考点时，以屏幕为标准偏移。绝对定位会忽略祖先元素的padding
