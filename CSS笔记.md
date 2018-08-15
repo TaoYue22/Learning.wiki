@@ -69,7 +69,7 @@
 * box-sizeing：设置padding和border，保证元素空间不变
 * margin：用于控制相邻关系的边距，如果是嵌套关系，对父元素设置border可以实现父子margin（优先考虑padding），margin: 0 auto水平居中
 ## 9. 定位
-* display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp)
+* display：元素应该生成的框的类型(http://www.w3school.com.cn/cssref/pr_class_display.asp),弹性盒子(http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html?utm_source=tuicool)
 * position：元素的定位类型(http://www.w3school.com.cn/cssref/pr_class_position.asp)
 * clip：裁剪绝对定位元素(rect (top, right, bottom, left)按照上右下左裁剪)
 * float：浮动(http://www.w3school.com.cn/css/css_positioning_floating.asp),浮动不允许margin，浮动不区分块级和行内元素，都能显示同一行，在浮动流中，行内元素也能设置宽高，清除浮动允许你在不设置父元素标签的情况下，也能独立的显示2行（https://blog.csdn.net/u011342403/article/details/70568271）
@@ -98,7 +98,7 @@
 * overflow：裁剪(visible不裁剪, hidden裁剪不滚动, scroll裁剪滚动, auto超出就滚动)
 * rotation：旋转(rotation: 0-360deg)浏览器暂时不支持
 ## 15. Content
-* Content：插入生成内容content: " (" attr(href) ")"
+* content：插入生成内容content: " (" attr(href) ")"
 * counter-increment：计数器增量(http://www.w3school.com.cn/tiy/t.asp?f=csse_gen_counter-reset)
 * counter-reset：重置计数器
 ## 16. 多列属性(Chrome和Safari使用-webkit-前缀, Firefox使用-moz-前缀)
