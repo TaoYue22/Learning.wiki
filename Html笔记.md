@@ -22,6 +22,7 @@
 * \<detail>,\<summary>：详情和概要标签
 * \<marquee>：跑马灯，默认从右向左，direction控制方向，scorllamount设置滚动速度，loop滚动属性，behavior滚动类型
 * \<dl>, \<dt>, \<dd>：定义列表
+* \<svg>：矩形（使用rect标签，定义x,y来指定矩形的定位，width和height指定大小，rx和ry指定圆角）|圆形（使用circle标签，定义x,y指定圆形中心点，r指定半径）|椭圆（使用ellipse标签，定义x,y指定椭圆中心点，rx和ry指定左右上下半径）|线条（使用line标签，定义x1,y1,x2,y2指定线条的坐标点）|多边形（使用polygon标签，使用points属性来指定多个点的x和y坐标，空格分隔）|折线（使用polyline标签，points属性指定多个点的坐标）|路径（使用path标签，http://www.w3school.com.cn/svg/svg_path.asp）
 <pre>
 &lt;dl&gt;
   &lt;dt&gt;计算机&lt;/dt&gt;
