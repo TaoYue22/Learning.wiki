@@ -1,4 +1,5 @@
 # JavaScript笔记
+* 在JS中，简单数据类型（Number，String，Boolean，Undefined，Null）存储在栈区，赋值是直接是值赋值。复杂数据类型（Object）是存储在堆区，赋值是地址赋值
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
