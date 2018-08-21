@@ -1,5 +1,5 @@
 # JavaScript笔记
-* 在JS中，简单数据类型（Number，String，Boolean，Undefined，Null）存储在栈区，赋值是直接是值赋值。复杂数据类型（Object）是存储在堆区，赋值是地址赋值
+* 在JS中，简单数据类型（Number，String，Boolean，Undefined，Null）存储在栈区，赋值是直接是值赋值。复杂数据类型（Object，Array，Date...）是存储在堆区，赋值是地址赋值
 * 字面量和new方法的区别在于，new方法会调用构造函数来创建
 * var声明变量，作用域会提前。不使用var直接给未声明的全局变量赋值，作用域不提前。声明2个变量var a = 1, b = 1,给变量赋值var a = b = 1。
 * 能产生对象的函数都是构造函数
