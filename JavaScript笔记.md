@@ -15,6 +15,7 @@
 * slice()：返回一个包含从start到end的数据
 * splice()：删除某个元素, splice(index,howmany,item1...)
 * sort()：排序，默认ASCII码从小到大，设置回调函数可以规定排序的方式。array.sort(function(a, b){return a - b;})，用于简单数组升序
+* forEach：遍历数组，array.forEach(function(value, index){})
 ## Boolean
 * toString()：字符串化
 ## Date
