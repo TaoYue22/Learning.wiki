@@ -20,6 +20,7 @@
 * toString()：字符串化
 * map()：根据回调函数return一个新的数组，例如输出value*value的数组
 * filter()：根据回调函数过滤出一个新的数组
+* every()和some()：数组全满足条件和数组部分满足条件才返回true
 ## Date
 * getTimezoneOffset()：本地时间与 GMT 时间之间的时间差，以分钟为单位，除以60是相差的时区
 * parse()：获取从 1970/01/01 到指定日期的毫秒数Date.parse(datestring)
