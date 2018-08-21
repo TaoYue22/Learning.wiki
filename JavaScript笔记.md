@@ -16,11 +16,11 @@
 * splice()：删除某个元素, splice(index,howmany,item1...)
 * sort()：排序，默认ASCII码从小到大，设置回调函数可以规定排序的方式。array.sort(function(a, b){return a - b;})，用于简单数组升序
 * forEach：遍历数组，array.forEach(function(value, index){})，用于避免同步和异步的问题
-## Boolean
-* toString()：字符串化
 * map()：根据回调函数return一个新的数组，例如输出value*value的数组
 * filter()：根据回调函数过滤出一个新的数组
 * every()和some()：数组全满足条件和数组部分满足条件才返回true
+## Boolean
+* toString()：字符串化
 ## Date
 * getTimezoneOffset()：本地时间与 GMT 时间之间的时间差，以分钟为单位，除以60是相差的时区
 * parse()：获取从 1970/01/01 到指定日期的毫秒数Date.parse(datestring)
