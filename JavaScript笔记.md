@@ -101,7 +101,7 @@
 * hasAttribute()：判断是否拥有指定属性
 * innerHTML：返回子元素的标签和文字
 * innerText：返回子元素的文字
-* value：针对input，textArea等输入框，获取文本框中的值
+* value：针对input，textArea等单标签输入框，获取文本框中的值
 * clientHeight，clientWidth：元素的可见高度和宽度
 * offsetHeight，offsetWidth：返回元素的高度和宽度
 * scrollHeight，scrollWidth：返回元素的整体高度和宽度
