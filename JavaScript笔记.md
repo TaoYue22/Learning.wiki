@@ -89,6 +89,7 @@
 * previousElementSibling：上一个节点（兼容IE低版本需要使用previousSibling）
 * firstElementChild：第一个节点（兼容IE低版本需要使用firstChild）
 * lastElementChild：第一个节点（兼容IE低版本需要使用lastChild）
+* hasChildNodes()：是否拥有子节点
 * childNodes：所有子节点（NodeType==1元素节点；NodeType==2属性节点；NodeType==3文本节点）
 * children：获取所有NodeType为1的元素节点（IE8以下会获取注释的节点）
 * appendChild()：在父元素最后添加新的子节点
@@ -98,8 +99,9 @@
 * cloneNode()：克隆当前元素，参数：false表示浅拷贝，只拷贝一层，true表示深拷贝，拷贝所有子元素
 * getAttribute()，setAttribute()，removeAttribute()：节点的属性操作
 * hasAttribute()：判断是否拥有指定属性
-* hasChildNodes()：是否拥有子节点
-* innerHTML：返回元素的内容
+* innerHTML：返回子元素的标签和文字
+* innerText：返回子元素的文字
+* value：针对input，textArea等输入框，获取文本框中的值
 * clientHeight，clientWidth：元素的可见高度和宽度
 * offsetHeight，offsetWidth：返回元素的高度和宽度
 * scrollHeight，scrollWidth：返回元素的整体高度和宽度
