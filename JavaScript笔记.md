@@ -60,6 +60,7 @@
 * prompt()：显示提示框(text对话框中显示的纯文本，默认的输入文本)
 * resizeTo()，resizeby()：调整窗口的大小，调整到窗口的大小
 * scrollBy()，scrollTo()：内容滚动到指定的目标
+* window.onload =...：用于有效避免document未加载完成，js中引用了document中的元素而导致的js报错的问题
 ## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
