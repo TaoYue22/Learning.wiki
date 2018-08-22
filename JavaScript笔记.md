@@ -89,6 +89,8 @@
 * previousElementSibling：上一个节点（兼容IE低版本需要使用previousSibling）
 * firstElementChild：第一个节点（兼容IE低版本需要使用firstChild）
 * lastElementChild：第一个节点（兼容IE低版本需要使用lastChild）
+* childNodes：所有子节点（NodeType==1元素节点；NodeType==2属性节点；NodeType==3文本节点）
+* children：获取所有NodeType为1的元素节点（IE8以下会获取注释的节点）
 * appendChild()：添加新的子节点
 * getAttribute()：返回元素节点的指定属性值
 * hasAttribute()：判断是否拥有指定属性
