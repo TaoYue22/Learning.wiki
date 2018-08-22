@@ -91,8 +91,12 @@
 * lastElementChild：第一个节点（兼容IE低版本需要使用lastChild）
 * childNodes：所有子节点（NodeType==1元素节点；NodeType==2属性节点；NodeType==3文本节点）
 * children：获取所有NodeType为1的元素节点（IE8以下会获取注释的节点）
-* appendChild()：添加新的子节点
-* getAttribute()：返回元素节点的指定属性值
+* appendChild()：在父元素最后添加新的子节点
+* insertBefore()：在元素前插入元素，参数一：被插入的元素；参数二：插入的位置
+* removeChild()：删除子元素，参数：元素节点
+* remove()：删除当前元素，xxx.remove()
+* cloneNode()：克隆当前元素，参数：false表示浅拷贝，只拷贝一层，true表示深拷贝，拷贝所有子元素
+* getAttribute()，setAttribute()，removeAttribute()：节点的属性操作
 * hasAttribute()：判断是否拥有指定属性
 * hasChildNodes()：是否拥有子节点
 * innerHTML：返回元素的内容
