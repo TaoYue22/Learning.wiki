@@ -63,6 +63,7 @@
 * resizeTo()，resizeby()：调整窗口的大小，调整到窗口的大小
 * scrollBy()，scrollTo()：内容滚动到指定的目标
 * window.onload =...：用于有效避免document未加载完成，js中引用了document中的元素而导致的js报错的问题
+* instanceof：返回是否为指定的数据类型，typeof返回原型链顶端的类型，instanceof只要是原型链中祖先的类型返回都是true
 ## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
