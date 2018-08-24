@@ -99,6 +99,7 @@
 * lastElementChild：第一个节点（兼容IE低版本需要使用lastChild）
 * hasChildNodes()：是否拥有子节点
 * childNodes：所有子节点（NodeType==1元素节点；NodeType==2属性节点；NodeType==3文本节点）
+* parentNode：获取父节点
 * children：获取所有NodeType为1的元素节点（IE8以下会获取注释的节点）
 * appendChild()：在父元素最后添加新的子节点
 * insertBefore()：在元素前插入元素，参数一：被插入的元素；参数二：插入的位置
