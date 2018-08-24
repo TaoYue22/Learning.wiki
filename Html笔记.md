@@ -1,6 +1,7 @@
 # Html笔记
 ## Html标签
 * \<p>：只能包含内联元素，不能包含块级元素
+* \<input>：type="file"指定的是上传文件
 * \<strong>：定义强调语义
 * \<ins>：定义插入的文字（inserted）
 * \<em>：定义强调的文字，比strong轻
