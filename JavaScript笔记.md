@@ -26,9 +26,12 @@
 ## Boolean
 * toString()：字符串化
 ## Date
+* getFullYear()：获取年
+* getMonth()：获取月 - 1
 * getTimezoneOffset()：本地时间与 GMT 时间之间的时间差，以分钟为单位，除以60是相差的时区
 * parse()：获取从 1970/01/01 到指定日期的毫秒数Date.parse(datestring)
 * UTC()：Date.UTC(year,month,day,hours,minutes,seconds,ms),根据世界时返回 1970 年 1 月 1 日 到指定日期的毫秒数
+* setInterval(function, time),clearInterval(IntervalId)
 ## Math
 * abs(x)：绝对值
 * ceil(x)：对数字进行向上舍入
