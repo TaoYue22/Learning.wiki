@@ -39,18 +39,23 @@
 * round(x)：四舍五入
 ## Number
 * toString()：字符串化
-* toFixed()：截取指定长度小数点的字符串化，参数在0到20之间
+* toFixed()：截取指定长度小数点的字符串化，参数在0到20之间，四舍五入
 * toExponential()：转化为指数计数法
 * toPrecision()：转化为指定小数位的指数计数法，入参在1到21之间
 ## String
 * charAt()：返回在指定位置的字符
+* charCodeAt()：返回指定位置的字符编码
 * charCodeAt()：返回指定位置的Unicode编码
+* encodeURIComponent(),decodeURIComponent()：编解码
 * concat()：链接字符串
 * lastIndexOf()：从后向前检索字符串
 * match()：匹配指定字符串或者匹配正则表达式
 * replace()：替换字符串，参数一是正则表达式或者字符串，参数二是要替换的字符串
 * search()：检索字符串中指定的子字符串，参数是正则表达式或者字符串
-* slice()：截取并返回新的字符串
+* slice()：截取并返回新的字符串，参数一表示起始位置，参数二表示终止位置（不会对原string造成影响）
+* substr()：截取目标字符串，参数一表示起始位置，参数二表示长度
+* substring()：截取目标字符串，参数一表示起始位置，参数二表示终止位置
+* toUpperCase(),toLowerCase()：转换大小写
 ## Function
 * escape()和unescape()：对指定字符转义和反转义
 * eval()：计算某个字符串，并执行其中的的 JavaScript 代码
