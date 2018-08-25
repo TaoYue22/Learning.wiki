@@ -3,7 +3,7 @@
 * 堆区：由程序员分配释放，若开发者不释放，程序结束时，由OS释放。
 * 在JS中，简单数据类型（Number，String，Boolean，Undefined，Null）存储在**栈区**，赋值是直接是**值赋值**。复杂数据类型（Object，Array，Date...）是存储在**堆区**，赋值是**地址赋值**。
 * 字面量和new方法的区别在于，new方法会调用构造函数来创建，创建原型链，分配this指向
-* var声明变量，作用域会提前。不使用var直接给未声明的全局变量赋值，作用域不提前。声明2个变量var a = 1, b = 1,给变量赋值var a = b = 1。
+* var声明变量，作用域会提前。不使用var直接给未声明的全局变量赋值，作用域不提前。声明2个变量var a = 1, b = 1,给变量赋值var a = b = 1
 * 能产生对象的函数都是构造函数
 * this：1.谁调用指向谁。2.在函数中，this所在的函数在哪个对象中，this就指向该对象
 * 浏览器通过渲染引擎将页面文档以dom树形式保存渲染到内存中，getElementById是获取dom上的元素节点
@@ -32,6 +32,7 @@
 * parse()：获取从 1970/01/01 到指定日期的毫秒数Date.parse(datestring)
 * UTC()：Date.UTC(year,month,day,hours,minutes,seconds,ms),根据世界时返回 1970 年 1 月 1 日 到指定日期的毫秒数
 * setInterval(function, time),clearInterval(IntervalId)
+* setTimeout(function, time),clearTimeout(function, time)
 ## Math
 * abs(x)：绝对值
 * ceil(x)：对数字进行向上舍入
