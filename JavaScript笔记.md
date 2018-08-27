@@ -41,6 +41,8 @@
 * min(x,y)：返回较小值
 * random()：伪随机数
 * round(x)：四舍五入
+## Underscore
+https://underscorejs.org/
 ## Number
 * toString()：字符串化
 * toFixed()：截取指定长度小数点的字符串化，参数在0到20之间，四舍五入
@@ -115,7 +117,7 @@
 * innerHTML：返回子元素的标签和文字
 * innerText：返回子元素的文字
 * value：针对input，textArea等单标签输入框，获取文本框中的值
-* clientHeight，clientWidth：元素的可见高度和宽度
+* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度
 * offsetHeight，offsetWidth：返回元素的高度和宽度
 * scrollHeight，scrollWidth：返回元素的整体高度和宽度
 * scrollTop，scrollLeft：返回元素左边缘与视图之间的距离
