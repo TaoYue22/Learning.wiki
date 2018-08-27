@@ -117,8 +117,11 @@ https://underscorejs.org/
 * innerHTML：返回子元素的标签和文字
 * innerText：返回子元素的文字
 * value：针对input，textArea等单标签输入框，获取文本框中的值
-* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度
-* offsetHeight，offsetWidth：返回元素的高度和宽度
+* style.width,style.height：获取**行内样式**中的宽高属性,可读可写
+* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度，只读不写
+* offsetHeight，offsetWidth：返回元素的高度和宽度（包括content，padding和border），只读不写
+* offsetLeft，offsetTop：相对于祖先中最近的遇到的定位流的偏移（不包括content，padding和border），只读不写
+* offsetParent：返回祖先中最近的有定位的盒子
 * scrollHeight，scrollWidth：返回元素的整体高度和宽度
 * scrollTop，scrollLeft：返回元素左边缘与视图之间的距离
 * replaceChild()：替换元素子节点
