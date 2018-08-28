@@ -98,6 +98,10 @@ https://underscorejs.org/
 * domain：当前文档的域名
 * referrer：载入当前文档的URL的来源
 * URL：当前文档的URL
+## Event
+* screenX,screenY：相对于屏幕左上偏移量
+* pageX,pageY：相对于文档的左上偏移量，包含滚动的区域
+* clientX,clientY：相对于可视区域的左上偏移量
 ## Element
 * nextElementSibling：下一个节点（兼容IE低版本需要使用nextSibling）
 * previousElementSibling：上一个节点（兼容IE低版本需要使用previousSibling）
@@ -118,7 +122,8 @@ https://underscorejs.org/
 * innerText：返回子元素的文字
 * value：针对input，textArea等单标签输入框，获取文本框中的值
 * style.width,style.height：获取**行内样式**中的宽高属性,可读可写
-* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度，只读不写
+* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度，只读不写（包括content和padding）
+* clientLeft,clientTop：返回元素左上边框的宽度，只读不写
 * offsetHeight，offsetWidth：返回元素的高度和宽度（包括content，padding和border），只读不写
 * offsetLeft，offsetTop：相对于祖先中最近的遇到的定位流的偏移（不包括content，padding和border），只读不写
 * offsetParent：返回祖先中最近的有定位的盒子
