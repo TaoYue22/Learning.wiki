@@ -7,6 +7,7 @@
 * 能产生对象的函数都是构造函数
 * this：1.谁调用指向谁。2.在函数中，this所在的函数在哪个对象中，this就指向该对象
 * 浏览器通过渲染引擎将页面文档以dom树形式保存渲染到内存中，getElementById是获取dom上的元素节点
+* 节流：通过在高频率的动作中，使用clearTimeout和setTimeout来减少频率，比如onresize和onscroll
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
@@ -74,15 +75,17 @@ https://underscorejs.org/
 * print()：打印当前页面
 * prompt()：显示提示框(text对话框中显示的纯文本，默认的输入文本)
 * resizeTo()，resizeby()：调整窗口的大小，调整到窗口的大小
-* scrollBy()，scrollTo()：内容滚动到指定的目标
+* scrollBy(x, y)，scrollTo(x, y)：内容滚动到指定的目标
 * window.onload =...：用于有效避免document未加载完成，js中引用了document中的元素而导致的js报错的问题
 * instanceof：返回是否为指定的数据类型，typeof返回原型链顶端的类型，instanceof只要是原型链中祖先的类型返回都是true
+* pageYOffset(scrollTop的兼容写法，高版本浏览器支持)兼容写法如下：window.pageYOffset||document.documentElement.scollTop||document.body.scollTop||0
+* pageXOffset(scrollLeft的兼容写法，高版本浏览器支持)
+* innerWidth(clientWidth的兼容写法，高版本浏览器支持)兼容写法如下：window.innerWidth||document.documentElement.clientWidth||document.body.clientWidth
+* innerHeight(clientHeight的兼容写法，高版本浏览器支持)
 ## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
 * appName：浏览器的名称
-* pageYOffset(scrollTop的兼容写法，高版本浏览器支持)
-* pageXOffset(scrollLeft的兼容写法，高版本浏览器支持)
 ## Screen对象属性
 * availHeight：显示屏幕的高度 (除 Windows 任务栏之外)
 * height：显示屏的高度
@@ -115,6 +118,7 @@ https://underscorejs.org/
 * parentNode：获取父节点
 * children：获取所有NodeType为1的元素节点（IE8以下会获取注释的节点）
 * appendChild()：在父元素最后添加新的子节点
+* replaceChild()：替换元素子节点
 * insertBefore()：在元素前插入元素，参数一：被插入的元素；参数二：插入的位置
 * removeChild()：删除子元素，参数：元素节点
 * remove()：删除当前元素，xxx.remove()
@@ -125,14 +129,13 @@ https://underscorejs.org/
 * innerText：返回子元素的文字
 * value：针对input，textArea等单标签输入框，获取文本框中的值
 * style.width,style.height：获取**行内样式**中的宽高属性,可读可写
-* documentElement.clientHeight，documentElement.clientWidth：元素的可见高度和宽度，只读不写（包括content和padding）
+* clientHeight，clientWidth：元素的可见高度和宽度，只读不写（包括content和padding）
 * clientLeft,clientTop：返回元素左上边框的宽度，只读不写
 * offsetHeight，offsetWidth：返回元素的高度和宽度（包括content，padding和border），只读不写
 * offsetLeft，offsetTop：相对于祖先中最近的遇到的定位流的偏移（不包括content，padding和border），只读不写
 * offsetParent：返回祖先中最近的有定位的盒子
-* scrollHeight，scrollWidth：返回元素的整体高度和宽度
-* scrollTop，scrollLeft：返回元素上左边缘与视图之间的距离
-* replaceChild()：替换元素子节点
+* scrollHeight，scrollWidth：返回元素的能够产生滚动的高度和宽度
+* scrollTop，scrollLeft：返回元素上左边缘与视图之间的已经滚动的距离
 ## 常用公式
 * 进度条百分比：移动的距离*100/(进度条长度-进度条按钮的长度)
 * 放大镜效果：小图移动的举例/大图移动的举例 == 小图的宽度/大图的宽度
