@@ -81,6 +81,8 @@ https://underscorejs.org/
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
 * appName：浏览器的名称
+* pageYOffset(scrollTop的兼容写法，高版本浏览器支持)
+* pageXOffset(scrollLeft的兼容写法，高版本浏览器支持)
 ## Screen对象属性
 * availHeight：显示屏幕的高度 (除 Windows 任务栏之外)
 * height：显示屏的高度
@@ -98,6 +100,7 @@ https://underscorejs.org/
 * domain：当前文档的域名
 * referrer：载入当前文档的URL的来源
 * URL：当前文档的URL
+* compatMode：CSS1Compat标准模式，其他代表怪异模式
 ## Event
 * screenX,screenY：相对于屏幕左上偏移量
 * pageX,pageY：相对于文档的左上偏移量，包含滚动的区域
@@ -128,6 +131,11 @@ https://underscorejs.org/
 * offsetLeft，offsetTop：相对于祖先中最近的遇到的定位流的偏移（不包括content，padding和border），只读不写
 * offsetParent：返回祖先中最近的有定位的盒子
 * scrollHeight，scrollWidth：返回元素的整体高度和宽度
-* scrollTop，scrollLeft：返回元素左边缘与视图之间的距离
+* scrollTop，scrollLeft：返回元素上左边缘与视图之间的距离
 * replaceChild()：替换元素子节点
+## 常用公式
+* 进度条百分比：移动的距离*100/(进度条长度-进度条按钮的长度)
+* 放大镜效果：小图移动的举例/大图移动的举例 == 小图的宽度/大图的宽度
+* 自制滚动条效果：滚动条的长度/盒子的长度 == 盒子的长度/内容的长度&&内容走的距离/滚动条走的距离 == (内容-盒子的长度)/(盒子-滚动条的长度)
+
 ## JavaScript参考手册：http://www.w3school.com.cn/jsref/jsref_obj_array.asp
