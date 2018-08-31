@@ -137,5 +137,5 @@ https://underscorejs.org/
 * 进度条百分比：移动的距离*100/(进度条长度-进度条按钮的长度)
 * 放大镜效果：小图移动的举例/大图移动的举例 == 小图的宽度/大图的宽度
 * 自制滚动条效果：滚动条的长度/盒子的长度 == 盒子的长度/内容的长度&&内容走的距离/滚动条走的距离 == (内容-盒子的长度)/(盒子-滚动条的长度)
-
+* 缓动动画公式：begin = begin + (end - begin) * 0.1
 ## JavaScript参考手册：http://www.w3school.com.cn/jsref/jsref_obj_array.asp
