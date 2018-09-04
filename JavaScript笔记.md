@@ -84,6 +84,7 @@ https://underscorejs.org/
 * innerHeight(clientHeight的兼容写法，高版本浏览器支持)
 * getSelection()：获取用户选中的内容(window.getSelection().toString||document.selection.createRange().text)
 * 防止拖拽时选中拖拽区域中的内容：window.getSelection ? window.getSelection().removeAllRanges() : document.selection.empty()
+* 获取元素的样式表中的样式：obj.currentStyle（非标准）|| window.getComputedStyle(元素， 伪类)[属性]
 ## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
@@ -138,6 +139,7 @@ https://underscorejs.org/
 * offsetParent：返回祖先中最近的有定位的盒子
 * scrollHeight，scrollWidth：返回元素的能够产生滚动的高度和宽度
 * scrollTop，scrollLeft：返回元素上左边缘与视图之间的已经滚动的距离
+* 动态返回参数：documentElement[变量]，根据变量中的值动态的取值，例如"left"或"height"
 ## 常用公式
 * 进度条百分比：移动的距离*100/(进度条长度-进度条按钮的长度)
 * 放大镜效果：小图移动的举例/大图移动的举例 == 小图的宽度/大图的宽度
