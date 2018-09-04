@@ -82,6 +82,8 @@ https://underscorejs.org/
 * pageXOffset(scrollLeft的兼容写法，高版本浏览器支持)
 * innerWidth(clientWidth的兼容写法，高版本浏览器支持)兼容写法如下：window.innerWidth||document.documentElement.clientWidth||document.body.clientWidth
 * innerHeight(clientHeight的兼容写法，高版本浏览器支持)
+* getSelection()：获取用户选中的内容(window.getSelection().toString||document.selection.createRange().text)
+* 防止拖拽时选中拖拽区域中的内容：window.getSelection ? window.getSelection().removeAllRanges() : document.selection.empty()
 ## Navigator对象属性(http://www.w3school.com.cn/jsref/dom_obj_navigator.asp)
 * cookieEnabled：是否启用cookie
 * browserLanguage：浏览器的语言
