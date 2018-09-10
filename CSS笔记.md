@@ -113,7 +113,7 @@
 ## 17. 2D/3D 转换属性
 * transform：旋转(rotate)、缩放(scale)、移动(translate)、倾斜(http://www.w3school.com.cn/cssref/pr_transform.asp)
 * transform-origin：改变被转换元素的中心点(x, y, z轴)
-* transform-style：被嵌套元素在3D 空间中如何展示(flat不保留3D位置, preserve-3d保留3D位置)
+* transform-style：被嵌套元素在3D 空间中如何展示(flat不保留3D位置, preserve-3d保留3D位置)，此属性要设置父元素之上
 * perspective：3D 元素的透视效果(number, none)，此属性要设置父元素之上
 * perspective-origin：3D 元素的旋转支点(x-axis, y-axis)
 * backface-visibility：元素在不面对屏幕时是否可见(visible可见, hidden不可见)
