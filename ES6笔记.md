@@ -6,4 +6,5 @@
 * startsWith(),endsWith()：是否以指定字符开头
 * repeat()：重复字符串，参数是次数
 * 函数默认参数：function show(a='1', b='2'){xxx}
-* 扩展运算符：...(function show(...a){xxx};show(1,2,3,4,5);传入的参数a会变成一个数组)
+* 扩展运算符：...符号(function show(...a){xxx};show(1,2,3,4,5);传入的参数a会变成一个数组。function show(a,b,c){xxx};show(...[1, 2, 3]))
+* 数组的深拷贝可以使用扩展运算符：arr2 = [...arr1]
