@@ -11,7 +11,10 @@
 * 箭头函数：let show = (参数) => {函数体}。1.this指向的不再是调用方，而是指向函数所在的对象 2.函数中没有arguments 3..箭头函数不能做构造函数
 * for(var value of myArray):for of不会向for in那样遍历原型对象中的方法，of一般循环数组，in循环对象
 * Object.assign({}，object1, object2):1.合并参数 2.对象深拷贝
-* Promise:let promise = new Promise(function(resolve, reject){if(xxx) resolve("成功")else reject("失败")}); promise.then(function res(){}, function err(){});
+* Promise:let promise = new Promise(function(resolve, reject){if(xxx) resolve("成功")else reject("失败")}); promise.then(function(res){}, function(err){});
 ## 模块化(必须在服务器环境)
-* 定义模块：export (export const a = '1';)
-* 引入模块：使用import，只会导入一次(import {a} from './module/module.js')
+* 定义模块：export (const a = '1';const b = '2';export{a as A, b})
+* 引入模块：使用import，只会导入一次(import {A, b as B} from './module/module.js';import * as json from './module/module.js')
+* 模块导入的内容会实时更改
+* 动态加载模块：import('./module/module.js').then(function(res){})或者import('./module/module.js').then(res => {})
+* import加载返回的是一个Promise对象
