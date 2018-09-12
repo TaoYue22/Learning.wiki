@@ -10,3 +10,4 @@
 * rest运算符：...符号，把逗号隔开的值序列组合成一个数组(function show(...a){xxx};show(1,2,3,4,5);).一般用于解构或者函数传参转为数组
 * 箭头函数：let show = (参数) => {函数体}。1.this指向的不再是调用方，而是指向函数所在的对象 2.函数中没有arguments 3..箭头函数不能做构造函数
 * for(var value of myArray):for of不会向for in那样遍历原型对象中的方法，of一般循环数组，in循环对象
+* Object.assign({}，object1, object2):1.合并参数 2.对象深拷贝
