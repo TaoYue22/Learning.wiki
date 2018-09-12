@@ -19,8 +19,8 @@
 * slice()：返回一个包含从start到end的数据
 * splice()：删除某个元素, splice(index,howmany,item1...)
 * sort()：排序，默认ASCII码从小到大，设置回调函数可以规定排序的方式。array.sort(function(a, b){return a - b;})，用于简单数组升序
-* forEach：遍历数组，array.forEach(function(value, index){})，用于避免同步和异步的问题
-* map()：根据回调函数return一个新的数组，例如输出value*value的数组
+* forEach：遍历数组，array.forEach(function(value, index){})，用于避免同步和异步的问题，没有返回值
+* map()：根据回调函数return一个新的数组，例如输出value*value的数组，没有return就是forEach，有返回值
 * filter()：根据回调函数过滤出一个新的数组
 * every()和some()：数组全满足条件和数组部分满足条件才返回true
 * isArray()：判断是否为数据类型，var result = Array.isArray(arr)
