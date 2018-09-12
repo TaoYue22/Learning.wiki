@@ -52,7 +52,6 @@ https://underscorejs.org/
 * toPrecision()：转化为指定小数位的指数计数法，入参在1到21之间
 ## String
 * charAt()：返回在指定位置的字符
-* charCodeAt()：返回指定位置的字符编码
 * charCodeAt()：返回指定位置的Unicode编码
 * encodeURIComponent(),decodeURIComponent()：编解码
 * concat()：链接字符串
