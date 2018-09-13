@@ -24,3 +24,4 @@
 * 语法：class Person{constructor(name){this.name = name;}showAge(){xxx}};new Person('A');
 * 注意点：类不是json，不需要逗号分隔。
 * 类没有作用域提升的功能，先定义，后调用。
+* getter和setter：设置和获取属性
