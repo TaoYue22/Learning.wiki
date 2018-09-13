@@ -11,6 +11,8 @@
 * 箭头函数：let show = (参数) => {函数体}。1.this指向的不再是调用方，而是指向函数所在的对象 2.函数中没有arguments 3..箭头函数不能做构造函数
 * for(var value of myArray):for of不会向for in那样遍历原型对象中的方法，of一般循环数组，in循环对象
 * Object.assign({}，object1, object2):1.合并参数 2.对象深拷贝
+## Promise
+* 原理：1.通过Promise.prototype.then和Promise.prototype.catch方法将观察者方法注册到被观察者Promise对象中，同时返回一个新的Promise对象，以便可以链式调用。2.被观察者管理内部pending、fulfilled和rejected的状态转变，同时通过构造函数中传递的resolve和reject方法以主动触发状态转变和通知观察者。
 * Promise:let promise = new Promise(function(resolve, reject){if(xxx) resolve("成功")else reject("失败")}); promise.then(function(res){}, function(err){});
 ## 模块化(必须在服务器环境)
 * 定义模块：export (const a = '1';const b = '2';export{a as A, b})
