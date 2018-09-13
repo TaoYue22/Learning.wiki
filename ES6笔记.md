@@ -20,3 +20,7 @@
 * 模块导入的内容会实时更改
 * 动态加载模块：import('./module/module.js').then(function(res){})或者import('./module/module.js').then(res => {})
 * import加载返回的是一个Promise对象
+## 类(Class)和继承
+* 语法：class Person{constructor(name){this.name = name;}showAge(){xxx}};new Person('A');
+* 注意点：类不是json，不需要逗号分隔。
+* 类没有作用域提升的功能，先定义，后调用。
