@@ -7,6 +7,7 @@
 * var声明变量，作用域会提前。不使用var直接给未声明的全局变量赋值，作用域不提前。声明2个变量var a = 1, b = 1,给变量赋值var a = b = 1
 * 能产生对象的函数都是构造函数
 * this：1.谁调用指向谁。2.在函数中，this所在的函数在哪个对象中，this就指向该对象
+* 矫正this：1.fn.call();2.fn.apply();3.fn.bind()
 * 浏览器通过渲染引擎将页面文档以dom树形式保存渲染到内存中，getElementById是获取dom上的元素节点
 * 节流：通过在高频率的动作中，使用clearTimeout和setTimeout来减少频率，比如onresize和onscroll
 ## Array
