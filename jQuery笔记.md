@@ -28,7 +28,7 @@
 ## jQuery遍历
 * parent()：返回直接父元素
 * parents()：所有的祖先元素，参数一是标签名，过滤指定的标签
-* parentsUntil()：$("span").parentsUntil("div")，返回<span> 与 <div> 元素之间的所有祖先元素
+* parentsUntil()：$("span").parentsUntil("div")，返回&lt;span&gt; 与 &lt;div&gt; 元素之间的所有祖先元素
 * children()：返回被选元素的所有直接子元素，参数一选择器
 * find()：根据条件查找，支持"*"，选择器和元素
 * siblings()：返回同胞元素，条件同上
