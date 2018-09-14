@@ -26,4 +26,4 @@
 * 类没有作用域提升的功能，先定义，后调用。
 * getter和setter：设置和获取属性  class Person{constructor(name){this.name = name;}getName1(name){return this.name}}; p1.getName1;
 * 静态方法：使用static修饰符(静态方法是直接使用类来调用，比如Person.showName()，普通方法是只有实例化出来的对象才能调用，比p1.showName())
-* 继承：extends，class Student extends Person{construct(args){super(args);xxx}}
+* 继承：extends，class Student extends Person{construct(args){super(args);xxx}}。如果子类想调用父类的方法，使用super.fn();
