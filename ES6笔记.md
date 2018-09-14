@@ -30,4 +30,4 @@
 ## async和await
 * 语法：async function readFile(){let res = await readFile('xxx/xxx.txt');}
 * 语义：async标识函数中有异步的请求，await标识后面的结果需要等待
-* 注意：<br>1.await必须放在async中。<br>2.await后面可以是Promise对象，也可以是数字，字符串，布尔。3<br>.async函数返回的是一个Promise对象。<br>4.只要await后面的Promise状态是reject，async函数会中断执行，所以使用await要使用try...catch或者Promise.catch
+* 注意：<br>1.await必须放在async中。<br>2.await后面可以是Promise对象，也可以是数字，字符串，布尔。<br>3.async函数返回的是一个Promise对象。<br>4.只要await后面的Promise状态是reject，async函数会中断执行，所以使用await要使用try...catch或者Promise.catch
