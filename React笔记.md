@@ -8,3 +8,7 @@
 * 属性验证：在createClass中除了render还有getDefaultProps方法，用于设置默认值，使用return
 * state：在createClass中增加一个getInitialState方法，return一个变量，state值变化会重新render
 * React事件：事件采用驼峰命名法，例如onClick
+## 组件的生命周期
+* Mounting：组件挂载，已插入真实的DOM
+* Updating：组件更新，正在被重新渲染
+* UnMounting：组件移出，已移出真实DOM
