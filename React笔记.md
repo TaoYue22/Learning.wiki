@@ -12,3 +12,4 @@
 * Mounting：组件挂载，已插入真实的DOM<br>1.componentWillMount:组件将要挂载方法，在render之前，只会执行一次<br>2.componentDidMount:组件已经挂载方法，在render之后，只会执行一次
 * Updating：组件更新，正在被重新渲染<br>1.componentWillReciveProps(Object nextProps):已加载组件收到props前调用<br>2.shouldComponentUpdate(Object nextProps, object nextState)判断组件是否重新渲染时调用，即收到新的props或者state时调用<br>3.ComponentWillUpdate(Object nextProps, Object nextState):组件将要更新时调用<br>4.ComponentDidUpdate(Object nextProps, Object nextState):组件已经更新时调用
 * UnMounting：组件移出，已移出真实DOM<br>1.ComponentWillUnmount():在组件将要移除前触发
+* 生命周期中与props和state相关的方法：<br>1.getDefaultProps:设置props属性的默认值<br>2.getInitialState:设置state属性的初始值
