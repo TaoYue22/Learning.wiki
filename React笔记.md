@@ -1,7 +1,7 @@
 * React的好处：组件化，虚拟DOM（性能高），跨平台（移动端）
 * React必须的三个js：<br>1.react.js(react开发的核心库) <br>2.react-dom.js(提供与DOM相关的功能)
 * ReactDOM.render():将模板转化成HTML语言，渲染DOM，并插入指定的DOM节点<br>,有3个参数：<br>1.模板的渲染内容，使用的是HTML格式，例如&lt;h1&gt;Hello World&lt;/h1&gt;，当内容是变量时，使用{value}来获取变量<br>2.模板需要插入的DOM节点，例如document.querySelector('#root')<br>3.回调函数
-* JSX:<br>1.必须借助React环境来运行<br>2.JSX标签就是HTML标签，在JS中不用""括起来，可以像HTML一样书写
+* JSX:<br>1.JSX语法不能直接运行，必须被babel-loader中react这个preset翻译<br>2.JSX标签就是HTML标签，在JS中不用""括起来，可以像HTML一样书写<br>3.JSX语法必须被一个大的元素包裹起来<br>4.JSX所有的标签必须是闭合起来的<br>5.class要写成className，for要写成htmlFor<br>6.JSX中只能使用JS注释，不能使用HTML注释<br>7.原生标签中，特殊属性要使用data-前缀，但是自定义属性不需要<br>8.表达式使用{}包括起来，{}中也可以放置函数，如果函数返回的是一个新的JSX语法，就会拼上这个新的JSX<br>9.内联样式要使用{{}}，外层代表变量，内层代表JSON的花括号，以JSON的键值格式<br>10.数组自动展开，前提是数组的内容是DOM元素的集合
 * React组件类：<br>1.组件以大写字母开头，驼峰命名<br>2.继承自ReactDOM.Component<br>3.核心代码：每个组件类必须实现自己的render方法，输出定义好的模板<br>4.组件只能包含一个顶级标签<br>Class App extends ReactDOM.Component{render(){return &lt;h1&gt;Hello World!&lt;h1/&gt;}}<br>ReactDOM.render(&lt;App/&gt;,document.querySelector('root'));
 * 在React中：选择器使用的关键字是className，for的关键字是htmlFor
 * children:调用组件时，如果render时，组件有子节点的话，所有的子节点会传入到this.props.children中<br>遍历children节点使用如下方法：React.Children.map(this.props.children,function(child){xxx})
