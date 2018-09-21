@@ -11,6 +11,7 @@
 * 浏览器通过渲染引擎将页面文档以dom树形式保存渲染到内存中，getElementById是获取dom上的元素节点
 * 节流：通过在高频率的动作中，使用clearTimeout和setTimeout来减少频率，比如onresize和onscroll
 * 继承：新的构造函数中要call父类，并且新构造函数的prototype要等于new父类(function Student(name,xxx){Person.call(this,name);xxx} Student.prototype = new Person();)
+* 闭包：一个函数能访问外部函数作用域中的变量
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
