@@ -9,6 +9,7 @@
 * 创建一个无状态组件直接用箭头函数来return就行，例如export default MyApp () =&gt; {return (&lt;h1&gt;Hello&lt;/h1&gt;)}
 * children:调用组件时，如果render时，组件有子节点的话，所有的子节点会传入到this.props.children中<br>遍历children节点使用如下方法：React.Children.map(this.props.children,function(child){xxx})
 * React事件：事件采用驼峰命名法，例如onClick
+* ref:定义在标签上来获取dom元素，使用时方法：this.refs.ref值来获取到对应的DOM元素
 ## 组件的生命周期
 * Mounting：组件挂载，已插入真实的DOM<br>1.componentWillMount:组件将要挂载方法，在render之前，只会执行一次<br>2.componentDidMount:组件已经挂载方法，在render之后，只会执行一次
 * Updating：组件更新，正在被重新渲染<br>1.componentWillReciveProps(Object nextProps):已加载组件收到props前调用<br>2.shouldComponentUpdate(Object nextProps, object nextState)判断组件是否重新渲染时调用，即收到新的props或者state时调用<br>3.ComponentWillUpdate(Object nextProps, Object nextState):组件将要更新时调用<br>4.ComponentDidUpdate(Object nextProps, Object nextState):组件已经更新时调用
