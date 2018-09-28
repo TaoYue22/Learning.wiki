@@ -12,6 +12,7 @@
 * 节流：通过在高频率的动作中，使用clearTimeout和setTimeout来减少频率，比如onresize和onscroll
 * 继承：新的构造函数中要call父类，并且新构造函数的prototype要等于new父类(function Student(name,xxx){Person.call(this,name);xxx} Student.prototype = new Person();)
 * 闭包：一个函数能访问外部函数作用域中的变量
+* 跨域：解决方案有如下几种：<br>1.设置Access-Control-Allow-Origin，在被请求的response-header中加入Access-Control-Allow-Origin，值配置为指定域，此方法需要在服务端设置<br>2.如果是页面嵌套的跨域，且是父子域的情况下，可以使用document.domain对iframe和主框架来设置相同的document.domain（只能设置父域的，不能设置子域）<br>3.可以设置一个隐藏的iframe，iframe的src设置跨域的网址，在网址中设置window.name，然后再将src设置为同域的网址，获取到iframe中的contentwindow.name即可<br>3.HTML5中新增的window.postMessage(date, origin),事件接收方使用window.onmessage(event){event.date}来获取数据<br>4.webSocket,只有在支持websocket的服务器才能支持，var socket = new webSocket("www.baidu.com");socket.send("msg");socket.onmessage(event){event.data}
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
