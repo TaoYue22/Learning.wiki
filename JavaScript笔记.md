@@ -144,6 +144,13 @@ https://underscorejs.org/
 * scrollHeight，scrollWidth：返回元素的能够产生滚动的高度和宽度
 * scrollTop，scrollLeft：返回元素上左边缘与视图之间的已经滚动的距离
 * 动态返回参数：documentElement[变量]，根据变量中的值动态的取值，例如"left"或"height"
+## AJAX
+* XHR创建对象：let xhr = new XMLHttpRequest()||new ActiveXObject("Microsoft.XMLHTTP");兼容IE8之前的写法
+* 新建XHR请求：xhr.open(method,url,async),method分为"GET"和"POST",async分为true和false
+* 添加XHR请求头：xhr.setRequestHeader("Content-type","application/x-www-form-urlencoded");
+* 发送请求：xhr.send()，可以加入参数，代表url后的参数
+* XHR的响应：let response = xhr.responseText或者let response = xhr.responseXML，根据不同的返回参数来确认不同的返回数据
+* AJAX请求readyState属性：readyState共有5个状态：<br>0: 请求未初始化<br>1: 服务器连接已建立<br>2: 请求已接收<br>3: 请求处理中<br>4: 请求已完成，且响应已就绪<br>除了readyState以外还有status属性，用于判断请求的状态，一般200代表请求OK，XHR有一个onreadystatechange方法，当readyState改变的时候，相应的会触发此方法。xhr.onreadystatechange = function(){...}
 ## 常用公式
 * 进度条百分比：移动的距离*100/(进度条长度-进度条按钮的长度)
 * 放大镜效果：小图移动的举例/大图移动的举例 == 小图的宽度/大图的宽度
