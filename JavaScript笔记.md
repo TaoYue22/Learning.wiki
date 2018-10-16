@@ -11,7 +11,7 @@
 * 浏览器通过渲染引擎将页面文档以dom树形式保存渲染到内存中，getElementById是获取dom上的元素节点
 * 去抖：在高频率的动作中，通过使用clearTimeout和setTimeout来控制用户一系列操作的最后发起请求，比如onresize和onscroll
 * 节流：在高频率的动作中，通过比较2次操作最小的时间来减少用户发起请求的数量，比如onresize和onscroll
-* defer和sync：<br>1.没有defer或async，浏览器会立即加载并执行指定的脚本<br>2.有 async，加载和渲染后续文档元素的过程将和脚本的加载与执行并行进行<br>3.有 defer，加载后续文档元素的过程将和脚本的加载并行进行（异步），但是脚本的执行在onload之前完成
+* defer和sync：<br>1.没有defer或async，浏览器会立即加载并执行指定的脚本<br>2.有 async，加载和渲染后续文档元素的过程将和脚本的加载与执行并行进行，执行时页面是暂停加载的<br>3.有 defer，加载后续文档元素的过程将和脚本的加载并行进行（异步），但是脚本的执行在页面加载之后，onload之前完成
 * 继承：新的构造函数中要call父类，并且新构造函数的prototype要等于new父类(function Student(name,xxx){Person.call(this,name);xxx} Student.prototype = new Person();)
 * 闭包：一个函数能访问外部函数作用域中的变量
 * 跨域：解决方案有如下几种：<br>1.设置Access-Control-Allow-Origin，在被请求的response-header中加入Access-Control-Allow-Origin，值配置为指定域，此方法需要在服务端设置<br>2.如果是页面嵌套的跨域，且是父子域的情况下，可以使用document.domain对iframe和主框架来设置相同的document.domain（只能设置父域的，不能设置子域）<br>3.可以设置一个隐藏的iframe，iframe的src设置跨域的网址，在网址中设置window.name，然后再将src设置为同域的网址，获取到iframe中的contentwindow.name即可<br>4.HTML5中新增的window.postMessage(date, origin),事件接收方使用window.onmessage(event){event.date}来获取数据<br>5.webSocket,只有在支持websocket的服务器才能支持，var socket = new webSocket("www.baidu.com");socket.send("msg");socket.onmessage(event){event.data}
