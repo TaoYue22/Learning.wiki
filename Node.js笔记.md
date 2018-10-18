@@ -28,3 +28,13 @@
 * util.isDate(object)：判断object是否为日期
 * util.isError(object)：判断object是否为错误对象
 ## 文件系统
+* fs.open(path, flags[, mode], callback)：异步打开文件
+* fs.stat(path, callback)：异步获取文件的方法
+* fs.writeFile(file, data[, options], callback)：异步写入文件的方法
+* fs.read(fd, buffer, offset, length, position, callback)：异步读取文件的方法，fd - 通过 fs.open() 方法返回的文件描述符。所以需要先open方法，然后执行read方法
+* fs.close(fd, callback)：关闭打开的文件的方法，需要先open再关闭
+* fs.ftruncate(fd, len, callback)：异步截取文件指定长度
+* fs.unlink(path, callback)：删除文件
+* fs.mkdir(path[, mode], callback)：创建文件目录
+* fs.readdir(path, callback)：读取文件目录
+* fs.rmdir(path, callback)：删除文件目录
