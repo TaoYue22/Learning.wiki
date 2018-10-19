@@ -13,7 +13,7 @@
 ## Stream
 * Stream 是一个抽象接口，Node 中有很多对象实现了这个接口。所有的 Stream 对象都是 EventEmitter 的实例，常用的事件包括data(data的回调函数是有入参的，入参是读取的数据)，end，finish，error这四种<br>1.读取数据流：fs.createReadStream('input.txt'); fs.setEncoding<br>2.写入流：fs.createWriteStream('output.txt'); fs.write(data, Encoding);<br>3.管道流，pipe方法可以链式调用：readerStream.pipe(writerStream);<br>4.链式流：fs.createReadStream('input.txt').pipe(zlib.createGzip()).pipe(fs.createWriteStream('input.txt.gz'));
 ## 路由
-* url模块：url模块可以获取到pathname和条件<br>1.url.parse(request.url).query:用于获取url?之后的参数<br>2.url.parse(string).pathname：用于获取ip和端口号之后的路径名
+* url模块：url模块可以获取到pathname和条件<br>1.url.parse(request.url).query:用于获取url?之后的参数<br>2.url.parse(request.url).pathname：用于获取ip和端口号之后的路径名
 * querystring模块：querystring模块可以取到url中的多有参数以key，value的形式存储，获取方法：querystring.parse(queryString)["key"]
 ## 全局对象
 * global 最根本的作用是作为全局变量的宿主，所有全局变量（除了 global 本身以外）都是 global 对象的属性
@@ -38,3 +38,11 @@
 * fs.mkdir(path[, mode], callback)：创建文件目录
 * fs.readdir(path, callback)：读取文件目录
 * fs.rmdir(path, callback)：删除文件目录
+## GET/POST请求
+* url.parse(req.url, true).query：可获取URL中的参数
+* 通过对request添加on事件，首先是on-data，将接收到的数据累加起来，再是on-end事件，使用querystring.parse(data)请求来将data转化为POST请求，然后在做响应的处理
+## Node.js工具模块
+* OS 模块：提供基本的系统操作函数
+* Path 模块：处理和转换文件路径的工具
+* Net模块：用于底层的网络通信。提供了服务端和客户端的的操作
+* Domain模块：简化异步代码的异常处理，可以捕捉处理try catch无法捕捉的。
