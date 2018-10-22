@@ -46,3 +46,22 @@
 * Path 模块：处理和转换文件路径的工具
 * Net模块：用于底层的网络通信。提供了服务端和客户端的的操作
 * Domain模块：简化异步代码的异常处理，可以捕捉处理try catch无法捕捉的。
+## Express
+* app.get('/', function (req, res) {},req和res的对象属性如下：
+<br>**req**：
+<br>1.req.body / req.cookies：获得「请求主体」/ Cookies
+<br>2.req.hostname / req.ip：获取主机名和IP地址
+<br>3.req.originalUrl：获取原始请求URL
+<br>4.req.params：获取路由的parameters
+<br>5.req.query：获取URL的查询参数串
+<br>6.req.get()：获取指定的HTTP请求头
+<br>**res**:
+<br>1.res.cookie(name，value [，option])：设置Cookie
+<br>2.res.clearCookie()：清除Cookie
+<br>3.res.get()：返回指定的HTTP头
+<br>4.res.redirect()：页面重定向
+<br>5.res.render(view,[locals],callback)：渲染一个view，同时向callback传递渲染后的字符串，如果在渲染过程中有错误发生next(err)将会被自动调用。callback将会被传入一个可能发生的错误以及渲染后的页面，这样就不会自动输出了。
+<br>6.res.send()：传送HTTP响应
+<br>7.res.status()：设置HTTP状态码
+* app.use(express.static('文件夹路径'))：设置静态文件路径
+* var cookieParser = require('cookie-parser');app.use(cookieParser())：当使用cookie-parser时，可以通过req.cookies获取cookie的对象
