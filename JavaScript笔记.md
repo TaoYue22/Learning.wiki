@@ -16,9 +16,9 @@
 * 闭包：一个函数能访问外部函数作用域中的变量
 * 跨域：解决方案有如下几种：<br>1.设置Access-Control-Allow-Origin，在被请求的response-header中加入Access-Control-Allow-Origin，值配置为指定域，此方法需要在服务端设置<br>2.如果是页面嵌套的跨域，且是父子域的情况下，可以使用document.domain对iframe和主框架来设置相同的document.domain（只能设置父域的，不能设置子域）<br>3.可以设置一个隐藏的iframe，iframe的src设置跨域的网址，在网址中设置window.name，然后再将src设置为同域的网址，获取到iframe中的contentwindow.name即可<br>4.HTML5中新增的window.postMessage(date, origin),事件接收方使用window.onmessage(event){event.date}来获取数据<br>5.webSocket,只有在支持websocket的服务器才能支持，var socket = new webSocket("www.baidu.com");socket.send("msg");socket.onmessage(event){event.data}
 * Http原理：客户端与服务端进行三次握手，建立连接
-* 事件循环代码执行顺序：从全局上下文进入函数调用栈开始，直到调用栈清空，然后执行所有的微任务，当所有的微任务执行完毕之后，再执行宏任务，其中一个宏任务的任务队列执行完毕，再次执行所有的微任务，一直循环直至执行完毕。
-<br>宏任务：script(整体代码), setTimeout, setInterval, setImmediate（NodeJs）, I/O, UI rendering
-<br>微任务：process.nextTick（NodeJs）, Promise, Object.observe(已废弃), MutationObserver(html5新特性)
+* **事件循环代码执行顺序**：从全局上下文进入函数调用栈开始，直到调用栈清空，然后执行所有的微任务，当所有的微任务执行完毕之后，再执行宏任务，其中一个宏任务的任务队列执行完毕，再次执行所有的微任务，一直循环直至执行完毕。
+<br>**宏任务**：script(整体代码), setTimeout, setInterval, setImmediate（NodeJs）, I/O, UI rendering
+<br>**微任务**：process.nextTick（NodeJs）, Promise, Object.observe(已废弃), MutationObserver(html5新特性)
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
