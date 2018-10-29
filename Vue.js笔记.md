@@ -5,7 +5,7 @@
 * v-html：为当前元素的子元素绑定标签
 * v-on：绑定事件，语法v-on:click:"function"
 * v-bind：用于绑定变量
-事件修饰符：
+* 事件修饰符：
 <br>1.stop：阻止事件冒泡，例如v-on:click.stop="function"
 <br>2.prevent：阻止默认事件
 <br>3.once：只执行一次方法
