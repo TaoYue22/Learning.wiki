@@ -5,6 +5,9 @@
 * v-html：为当前元素的子元素绑定标签
 * v-on：绑定事件，语法v-on:click:"function"
 * v-bind：用于绑定变量
+* v-if，v-else-if，v-else：条件判断
+* v-for：循环遍历，例如：&lt;li v-for="(item, index) in array"&gt;&lt;/li&gt;
+* template标签：模板标签，在具体页面中不展示，通常和v-for或v-if配套使用
 * 事件修饰符：
 <br>1.stop：阻止事件冒泡，例如v-on:click.stop="function"
 <br>2.prevent：阻止默认事件
