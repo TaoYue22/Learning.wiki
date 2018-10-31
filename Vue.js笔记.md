@@ -8,6 +8,8 @@
 * v-if，v-else-if，v-else：条件判断
 * v-for：循环遍历，例如：&lt;li v-for="(item, index) in array"&gt;&lt;/li&gt;
 * template标签：模板标签，在具体页面中不展示，通常和v-for或v-if配套使用
+* Vue.component( id, [definition] )：新建一个Vue的组件，组件下有template属性，返回一个固定的html模板，模板有且只有一个根标签(和React一样)，还有data(需要return一个新的对象，否则所有模板的数据都会变化)，methods，computed等
+* scoped属性：次属性加到组件的style中，保证样式的作用域
 * 事件修饰符：
 <br>1.stop：阻止事件冒泡，例如v-on:click.stop="function"
 <br>2.prevent：阻止默认事件
