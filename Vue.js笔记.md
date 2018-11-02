@@ -27,6 +27,8 @@
 <br>5.capture：使用事件捕获
 <br>6.self：当前元素为自身时触发
 <br>7.passive：事件的默认行为 (即滚动行为) 将会立即触发
+<br>8.native：使得非原生组件可以使用原生组件的方法，比如v-on:focus.native="function"
+<br>9.sync：对自定义组件上的一个值进行双向绑定的时候使用，只能绑定为一个变量，例如：v-bind.title.sync="message"。&lt;text-document v-bind:title="doc.title" v-on:update:title="doc.title = $event" &gt;&lt;/text-document&gt;可以直接定义为&lt;text-document v-bind.sync="doc"&gt;&lt;/text-document&gt;
 * 按键修饰符：
 <br>1.使用数字来表示不同的keyCode
 <br>2.一些特殊的keyCode可以用字母表示，例如v-on:keyUp.enter,v-on:keyUp.delete等
@@ -49,6 +51,8 @@
 * 对父组件和组件中的元素同事设置class或者style，样式会进行合并，而不是替换
 * 禁用特性继承：inheritAttrs: false
 * 组件的data必须是一个函数，要返回一个对象
-* 在自定义组件上使用v-model，需要组件内部的input添加两个属性，1.v-bind:value="value"，2.v-on:input="$emit('input', $event.target.value)"
-* slot：插槽标签，组件也可以自定义文本
+* 在自定义组件上使用v-model，需要组件内部的input添加两个属性，1.v-bind:value="value"，2.v-on:input="$emit('input', $event.target.value)"，当然如果是复选框的话，需要如下属性v-bind:checked="checked",$emit('change', $event.target.checked)
+* $listeners：使用$attrs传入所有的自定义组件上的属性，然后使用计算属性生成一个inputListeners对象，用于返回Object.assign({}, this.$listeners, 需要重写的监听器)，这样就可以使得自定义组件时一个完全透明的包裹器
+* slot：插槽标签，组件也可以自定义文本，存在一种具名卡槽，可以将父模板的内容传递给任意的位置，父模板使用slot="aa"，内容使用name="aa"来确定位置
+* keep-alive标签：保证被包裹的标签被缓存
 ## Vue.js参考实例：https://cn.vuejs.org/v2/guide/
