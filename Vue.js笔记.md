@@ -1,5 +1,5 @@
 # Vue.js笔记
-* Object.freeze()：阻止修改现有的属性，也意味着响应系统无法再追踪变化。
+* Vue.use：在new Vue之前使用，可以为Vue对象新增一个全局功能，可以是组件，方法，属性
 * Vue的生命周期
 ![](https://cn.vuejs.org/images/lifecycle.png)
 * v-html：为当前元素的子元素绑定标签
