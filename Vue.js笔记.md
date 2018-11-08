@@ -55,4 +55,15 @@
 * $listeners：使用$attrs传入所有的自定义组件上的属性，然后使用计算属性生成一个inputListeners对象，用于返回Object.assign({}, this.$listeners, 需要重写的监听器)，这样就可以使得自定义组件时一个完全透明的包裹器
 * slot：插槽标签，组件也可以自定义文本，存在一种具名卡槽，可以将父模板的内容传递给任意的位置，父模板使用slot="aa"，内容使用name="aa"来确定位置
 * keep-alive标签：保证被包裹的标签被缓存
+
+# Vuex
+* vuex核心：vuex的核心就是store，相当于一个仓库，不能直接更改store的状态，只能通过commit的方式显示地提交mutation
+* 创建一个store：通过语句const store = new Vuex.Store({});来创建store，通过store.commit(mutation中的方法)来触发状态变更
+* 注入store：在Vue实例化时通过注入store实现从根组件将store注入到所有的子组件中，所以在子组件中可以通过this.$store来获得
+* getters：类似于Vue中的computed计算属性，所有的计算属性会被缓存，直到值发生变化
+* mutation：store中唯一改变状态的方法是mutation，mutation中的方法更像是方法的注册，mutation可以荷载，this.$store.commit('事件'，荷载参数)，由于mutation是响应式的，所以最好在刚开始就定义好所有属性，当要新增属性的时候，使用扩展运算符，例如state.obj = { ...state.obj, newProp: 123 }，而且mutation必须是同步函数
+* action：action 提交的是 mutation，而不是直接变更状态，action 可以包含任意异步操作。action通过store.dispatch('increment')来触发
+* modules：当单一状态树非常大的时候，可以使用modules来分割，可以把store分为不同的模块，每个模块拥有自己的state，action，mutation等
+
 ## Vue.js参考实例：https://cn.vuejs.org/v2/guide/
+## Vuex参考实例：https://vuex.vuejs.org/zh/guide/
