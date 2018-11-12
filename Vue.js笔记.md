@@ -61,8 +61,8 @@
 * 创建一个store：通过语句const store = new Vuex.Store({});来创建store，通过store.commit(mutation中的方法)来触发状态变更
 * 注入store：在Vue实例化时通过注入store实现从根组件将store注入到所有的子组件中，所以在子组件中可以通过this.$store来获得
 * getters：类似于Vue中的computed计算属性，所有的计算属性会被缓存，直到值发生变化
-* mutation：store中唯一改变状态的方法是mutation，mutation中的方法更像是方法的注册，mutation可以荷载，this.$store.commit('事件'，荷载参数)，由于mutation是响应式的，所以最好在刚开始就定义好所有属性，当要新增属性的时候，使用扩展运算符，例如state.obj = { ...state.obj, newProp: 123 }，而且mutation必须是同步函数
-* action：action 提交的是 mutation，而不是直接变更状态，action 可以包含任意异步操作。action通过store.dispatch('increment')来触发
+* mutations：store中唯一改变状态的方法是mutation，mutation中的方法更像是方法的注册，mutation可以荷载，this.$store.commit('事件'，荷载参数)，由于mutation是响应式的，所以最好在刚开始就定义好所有属性，当要新增属性的时候，使用扩展运算符，例如state.obj = { ...state.obj, newProp: 123 }，而且mutation必须是同步函数
+* actions：action 提交的是 mutation，而不是直接变更状态，action 可以包含任意异步操作。action通过store.dispatch('increment')来触发
 * modules：当单一状态树非常大的时候，可以使用modules来分割，可以把store分为不同的模块，每个模块拥有自己的state，action，mutation等
 
 ## Vue.js参考实例：https://cn.vuejs.org/v2/guide/
