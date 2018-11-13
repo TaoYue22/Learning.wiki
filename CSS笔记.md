@@ -125,6 +125,12 @@
 * transition-timing-function：动画过渡的曲线(linear相同速度, ease慢快慢, ease-in开始慢, ease-out结束慢, ease-in-out开始和结束慢, 自定义)
 * transition-delay：过渡效果何时开始
 * transition：按照如上顺序定义过渡
-
+## Less(https://www.jianshu.com/p/48018e5da7dd)
+* 格式：Less所有的书写格式都是按照Json来的
+* 变量：使用@符号来定义变量，例如@color:red，变量也可以定义为类名
+* 混合：可以在当前的样式中引用其他样式
+* 函数：定义函数使用()，例如：.className(){color: red;}，函数可以添加入参，使用@开头作为形参。函数支持多态和默认值
+* 父子元素：父子元素直接以Json格式来书写，伪类通过&符号来声明.className{&:after{content:'content'}}
+* 引入其他样式，使用@import
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
