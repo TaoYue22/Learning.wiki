@@ -130,7 +130,14 @@
 * 变量：使用@符号来定义变量，例如@color:red，变量也可以定义为类名
 * 混合：可以在当前的样式中引用其他样式
 * 函数：定义函数使用()，例如：.className(){color: red;}，函数可以添加入参，使用@开头作为形参。函数支持多态和默认值
-* 父子元素：父子元素直接以Json格式来书写，伪类通过&符号来声明.className{&:after{content:'content'}}
+* 父子元素：父子元素直接以Json格式来书写，&直接代表的是父类.className{&:after{content:'content'}}，不写&代表以空格分开
 * 引入其他样式，使用@import
+## Sass(https://www.sasscss.com/getting-started/)
+* 格式：Less所有的书写格式都是按照Json来的
+* 变量：使用$符号来定义变量，变量的作用域为块级作用域
+* 父子元素：父子元素直接以Json格式来书写，&直接代表的是父类.className{&:after{content:'content'}}，不写&代表以空格分开，Sass的嵌套不仅仅只是如此，还支持+,~,>等
+* 引入其他样式，使用@import
+* 默认值：!default，如果在这之前没有设置变量的值，那么默认值就是!default代表的值
+* 注释：普通注释使用/**/，静默注释使用//，两者的区别是静默注释不会出现在生成的CSS中
 
 ## CSS参考手册：http://www.w3school.com.cn/cssref/index.asp
