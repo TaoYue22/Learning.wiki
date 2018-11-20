@@ -28,7 +28,7 @@
 <br>6.self：当前元素为自身时触发
 <br>7.passive：事件的默认行为 (即滚动行为) 将会立即触发
 <br>8.native：使得非原生组件可以使用原生组件的方法，比如v-on:focus.native="function"
-<br>9.sync：对自定义组件上的一个值进行双向绑定的时候使用，只能绑定为一个变量，例如：v-bind.title.sync="message"。&lt;text-document v-bind:title="doc.title" v-on:update:title="doc.title = $event" &gt;&lt;/text-document&gt;可以直接定义为&lt;text-document v-bind.sync="doc"&gt;&lt;/text-document&gt;
+<br>9.sync：对自定义组件上的一个值进行双向绑定的时候使用，例如父子组件相互通信时，例如：&lt;text-document v-bind:title="doc.title" v-on:update:title="doc.title = $event" &gt;&lt;/text-document&gt;等价于&lt;text-document v-bind.title.sync="doc.title"&gt;&lt;/text-document&gt;,在子组件内部发送this.$emit('update:title', title)
 * 按键修饰符：
 <br>1.使用数字来表示不同的keyCode
 <br>2.一些特殊的keyCode可以用字母表示，例如v-on:keyUp.enter,v-on:keyUp.delete等
