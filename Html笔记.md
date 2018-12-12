@@ -51,7 +51,7 @@
   &lt;/object&gt;
 &lt;/video&gt;
 </pre>
-* 拖放：被拖拽draggable="true", ondragstart决定拖动什么数据, 一般存放id, ondragover被拖动的数据能够被放置到何处, 在这阻止默认事件preventDefault, ondrop放开被拖数据时的事件，用appendChild来实现
+* 拖放：被拖拽draggable="true", ondragstart决定拖动什么数据, 一般存放id, ondragover被拖动的数据能够被放置到何处, 在这阻止默认事件preventDefault, ondrop放开被拖数据时的事件，用appendChild来实现。用event.dataTransfer对象来存储数据
 * 应用程序缓存：manifest(&lt;html manifest="demo.appcache"&gt;, manifest 文件需要设置正确的 MIME-type，即 "text/cache-manifest"。必须在 web 服务器上进行配置。)
 * Web worker：运行在后台的JavaScript, 不会影响页面性能(要保证存在的外部JS文件, 使用postMessage发送事件, 在代码中new Worker("JS文件所在的路径"), 使用onmessage接受后台JS收到的数据, webWorker.onmessage = function(event){event.data}, 终止webWorker使用webWorker.terminate())
 * EventSource：网页自动从服务器获得更新(http://www.w3school.com.cn/html/html5_serversentevents.asp)
