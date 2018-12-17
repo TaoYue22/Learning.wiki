@@ -44,6 +44,9 @@
 <br>1.对input增加一个keyup方法，使用this.$refs.id获取input的内容，绑定到需要显示的属性上
 <br>2.使用v-model来绑定当前输入值到一个变量中
 * computed和methods的区别：computed下的都是值，而methods里面的是方法，computed 是基于它的依赖缓存，只有相关依赖发生改变时才会重新取值，比如new Date(),methods在重新渲染的时候，函数总会重新调用执行。computed默认只有get方法，也可以自己设置set方法。
+* transtion：组件的过渡元素
+<br>1.过渡的类型：a.v-enter：过渡开始状态，插入前生效b.v-enter-active：过渡生效状态c.v-enter-to：进入过渡结束状态
+![](https://cn.vuejs.org/images/transition.png)
 ## 组件
 * 风格：首字母小写，且包含连字符
 * Vue中的components属性，用于局部注册组件，需要使用import来引入
