@@ -15,6 +15,7 @@
 * Vue.component( id, [definition] )：新建一个Vue的组件，组件下有template属性，返回一个固定的html模板，模板有且只有一个根标签(和React一样)，还有data(需要return一个新的对象，否则所有模板的数据都会变化)，methods，computed等
 * $前缀的实例属性与方法：用于获取自带的属性，比如$el === document.getElementById()
 * scoped属性：次属性加到组件的style中，保证样式的作用域
+* 组件的根元素继承特性：inheritAttrs属性默认是true，会把组件上的属性集成到根元素中，设置为false可以阻止继承
 * v-model修饰符
 <br>1.lazy修饰符：从input事件同步data中的数据变为Change事件同步data中的数据
 <br>2.number修饰符：自动将用户的输入值转为数值类型
