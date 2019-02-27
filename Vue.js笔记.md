@@ -16,6 +16,8 @@
 * $前缀的实例属性与方法：用于获取自带的属性，比如$el === document.getElementById()
 * scoped属性：次属性加到组件的style中，保证样式的作用域
 * 组件的根元素继承特性：inheritAttrs属性默认是true，会把组件上的属性集成到根元素中，设置为false可以阻止继承
+* 混入：minxin，可以在Vue实例外部定义任意的组件选项myMixin，在实例内部使用mixins: [myMixin]来将外部方法全部添加到实例中
+* 自定义指令：directives，可以定义指令，例如directives: {focus: {inserted: function(el){el.focus();}}},使用v-focus就可以在元素插入dom时自动获取焦点
 * v-model修饰符
 <br>1.lazy修饰符：从input事件同步data中的数据变为Change事件同步data中的数据
 <br>2.number修饰符：自动将用户的输入值转为数值类型
