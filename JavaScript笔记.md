@@ -22,6 +22,7 @@
 * **事件循环代码执行顺序**：从全局上下文进入函数调用栈开始，直到调用栈清空，然后执行所有的微任务，当所有的微任务执行完毕之后，再执行宏任务，其中一个宏任务的任务队列执行完毕，再次执行所有的微任务，一直循环直至执行完毕。
 <br>**宏任务**：script(整体代码) &gt; setTimeout &gt; setInterval &gt; setImmediate（NodeJs） &gt; I/O &gt; UI rendering
 <br>**微任务**：process.nextTick（NodeJs） &gt; Promise &gt; Object.observe(已废弃) &gt; MutationObserver(html5新特性)
+* 构造函数的安全模式：通过this instanceof Book，如果不是的话return new Book()
 ## Array
 * concat()：连接两个或更多的数组，并返回结果
 * join()：把数组的所有元素放入一个字符串。元素通过指定的分隔符进行分隔(默认逗号)
