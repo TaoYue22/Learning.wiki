@@ -17,3 +17,11 @@
 * 使用base64编码表示简单的图片
 ### 减少资源体积
 * 可以使用GZip压缩
+### JavaScript优化
+* 仅下载用户所需的代码 
+* 只加载可视区域需要的资源 
+* Webpack动态导入功能
+* Defer或Async加载JS
+* 最小化引入依赖
+### 延迟加载
+* 当滚动时，占位符出现在页面上时，图片或资源才会下载（https://codepen.io/FilipVitas/pen/pQBYQd）
